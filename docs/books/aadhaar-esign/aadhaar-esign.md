@@ -9,9 +9,11 @@
 
 # Chapter 1: Genesis — The Legal and Policy Foundation (2000–2014)
 
+**In plain language:** Before 2015, signing a document digitally in India meant buying a USB token, visiting an office to prove who you were, and renewing a certificate every year. The law that made this possible, the Information Technology Act 2000, recognised only that one narrow method. A 2008 amendment added Section 3A, which let the government approve new ways of signing electronically, and the First Schedule listed documents that still need pen and paper. While the legal groundwork was being laid, the Unique Identification Authority of India (UIDAI) was issuing Aadhaar numbers and building a real-time identity check. eSign combined the two: verify identity through Aadhaar, sign once, and discard the one-time key.
+
 ### 1.1 The IT Act, 2000: A Crypto-Signature for a Digital Age
 
-India's journey toward electronic signatures began with the **Information Technology Act, 2000** (IT Act), enacted on 17 October 2000, the same year India's software exports crossed $6 billion and the dot-com era was reshaping global commerce.[^1] The Act was India's legislative response to the UNCITRAL Model Law on Electronic Commerce (1996), giving legal recognition to electronic records and the transactions that produce them.
+India's journey toward electronic signatures began with the **Information Technology Act, 2000** (IT Act), which came into force on 17 October 2000, as the dot-com era was reshaping global commerce.[^1] The Act was India's legislative response to the UNCITRAL Model Law on Electronic Commerce (1996), giving legal recognition to electronic records and the transactions that produce them.
 
 But the IT Act's original signature framework was deliberately narrow: **Section 3** recognised only a specific class of "digital signatures" — asymmetric cryptosystems and hash functions that produced a unique, verifiable digital fingerprint. To sign a document, a user needed a **Digital Signature Certificate (DSC)** — a cryptographic credential bound to their identity — stored on a **hardware token** (a USB dongle) protected by a PIN. The DSC was issued by a **Certifying Authority (CA)** licensed by the newly created **Controller of Certifying Authorities (CCA)** under the Act's provisions.
 
@@ -26,13 +28,13 @@ For a country of 1 billion people in 2000, this was a fundamentally exclusive sy
 
 ### 1.2 The 2008 Amendment: Section 3A and the Birth of "Electronic Signatures"
 
-Eight years later, Parliament passed the **Information Technology (Amendment) Act, 2008** (effective 27 October 2009), a transformative rewrite that introduced **Section 3A** — a technology-neutral provision for "electronic signatures" as distinct from the narrower "digital signatures" of Section 3.[^3]
+Eight years later, Parliament passed the **Information Technology (Amendment) Act, 2008** (effective 27 October 2009), a far-reaching rewrite that introduced **Section 3A** — a technology-neutral provision for "electronic signatures" as distinct from the narrower "digital signatures" of Section 3.[^3]
 
 Section 3A(1) states that *"Authentication of any electronic record by a person by means of an electronic signature or electronic authentication technique which is considered reliable and specified in the Second Schedule shall be an effective method of authentication."*
 
-This was a critical departure from the original framework. Section 3 prescribed *which* technique was valid (asymmetric cryptosystem). Section 3A empowered the Central Government to **notify** new techniques by adding them to a **Second Schedule**, creating a mechanism for technological evolution without repeated legislative amendment. The Explanatory Memorandum made the intent explicit: the shift from "digital" to "electronic" was meant to accommodate emerging authentication technologies — biometrics, OTP-based verification, mobile signatures — that did not fit the rigid PKI model.[^4]
+This was a critical departure from the original framework. Section 3 prescribed *which* technique was valid (asymmetric cryptosystem). Section 3A gave the Central Government power to **notify** new techniques by adding them to a **Second Schedule**, creating a mechanism for technological evolution without repeated legislative amendment. The Explanatory Memorandum made the intent explicit: the shift from "digital" to "electronic" was meant to accommodate emerging authentication technologies — biometrics, one-time-password (OTP) verification, mobile signatures — that did not fit the rigid PKI model.[^4]
 
-The Amendment also added the **First Schedule** — a list of instruments and transactions for which electronic signatures were **not** valid. These carve-outs reflected caution about high-stakes legal instruments:
+The Act's **First Schedule** — carried through the 2008 amendment — lists instruments and transactions for which electronic signatures are **not** valid. These carve-outs reflected caution about high-stakes legal instruments:
 
 - Negotiable instruments (other than cheques)
 - Powers of attorney
@@ -46,9 +48,9 @@ These exclusions remain in force today and have shaped eSign's addressable marke
 
 While the IT Act's framework was being rewritten, a parallel project was taking shape. The **Unique Identification Authority of India (UIDAI)** was established in January 2009, tasked with issuing a 12-digit unique identity number — **Aadhaar** — to every resident, linked to their biometrics (ten fingerprints, iris scans, facial photograph) and demographics.
 
-The first Aadhaar number was issued in September 2010 in Tembhli village, Maharashtra. By early 2014, over 600 million Aadhaar numbers had been issued, creating the world's largest biometric identity database — the **Central Identities Data Repository (CIDR)** .
+The first Aadhaar number was issued in September 2010 in Tembhli village, Maharashtra.[^6] By 2014, over 600 million Aadhaar numbers had been issued, creating the world's largest biometric identity database — the **Central Identities Data Repository (CIDR)** .
 
-What UIDAI built alongside the identity infrastructure was equally consequential: the **e-KYC API** — a service that allowed authorised entities to verify an Aadhaar holder's identity in real-time using only their Aadhaar number and a one-time password (OTP) sent to their registered mobile number. By late 2014, UIDAI's authentication ecosystem was processing over 10 million transactions per month.[^6]
+What UIDAI built alongside the identity infrastructure was equally consequential: the **e-KYC API** — a service that allowed authorised entities to verify an Aadhaar holder's identity in real-time using only their Aadhaar number and a one-time password (OTP) sent to their registered mobile number. By late 2014, UIDAI's authentication ecosystem was processing millions of authentication transactions a month.[^6]
 
 But there was a missing link. The e-KYC API could prove *who you are* — it could not let you *sign a document*. The government had a world-class identity verification system and an obsolete signing infrastructure. The gap was eSign.
 
@@ -94,6 +96,8 @@ Imagine signing your name on a birthday card. If you could only sign in one spec
 
 # Chapter 2: The 2015 Moment — Gazette Notification and Operational Launch
 
+**In plain language:** eSign went live in 2015 in three steps: a January notification adding Aadhaar-based signing to the Second Schedule of the IT Act, April rules spelling out how it had to work, and June technical guidelines from the Controller of Certifying Authorities. Together they created the chain of application provider, eSign service provider, certifying authority and UIDAI that every eSign transaction follows today. Early uptake was slow because banks waited for the Reserve Bank of India to say the service was acceptable, so government tax and company filings carried the first years. The architecture was in place well before the market was.
+
 ### 2.1 GSR 61(E): The Notification That Created a Market
 
 On **28 January 2015**, the Ministry of Communications and Information Technology (MeitY) published **GSR 61(E)** in the Gazette of India — a crisp four-page notification that transformed India's digital signature landscape.[^9]
@@ -117,7 +121,7 @@ Seventy days later, on **8 April 2015**, MeitY notified the **Electronic Signatu
 - **Procedure for Aadhaar-based authentication**: The ESP must obtain explicit consent, verify the Aadhaar number, and perform authentication through UIDAI's API
 - **DSC issuance requirements**: The DSC must be issued only for the specific signing event, with limited validity, and the private key must be destroyed after use
 - **Security obligations**: HSMs must meet FIPS 140-2 Level 3 standards; all communication must be encrypted; audit trails must be maintained
-- **ASP onboarding**: ASPs must undergo security audits by CERT-In empanelled auditors, execute agreements with ESPs, and complete UAT in a sandbox environment before production access
+- **ASP onboarding**: ASPs must undergo security audits by Indian Computer Emergency Response Team (CERT-In) empanelled auditors, execute agreements with ESPs, and complete user acceptance testing (UAT) in a sandbox environment before production access
 
 The Rules created the three-actor model that defines eSign today: **ASP → ESP → CA**, with UIDAI providing the authentication layer.
 
@@ -129,7 +133,7 @@ On **24 June 2015**, the CCA published the **E-authentication Guidelines for eSi
 - **Key generation and storage**: Key pairs generated inside FIPS 140-2 HSMs; private keys never exported
 - **Session certificate validity**: Maximum 30 minutes — the session certificate is valid only for a single signing event
 - **Certificate chain**: All certificates must chain up to the **CCA India Root** (RCAI)
-- **OCSP and CRL**: Certificate status checking via OCSP responders maintained by each CA
+- **Online Certificate Status Protocol (OCSP) and Certificate Revocation List (CRL)**: Certificate status checking via OCSP responders maintained by each CA
 - **Timestamping**: Each signature must embed a trusted timestamp from a CCA-licensed Time Stamping Authority (TSA)
 - **Audit**: ESPs must maintain logs of all signing events for minimum 7 years
 
@@ -139,9 +143,9 @@ Initial adoption was cautious, driven by two factors:
 
 1. **Regulatory uncertainty**: The **Reserve Bank of India (RBI)** had not explicitly approved eSign for banking and financial transactions. Banks, being the largest potential consumers of digital signatures, waited for RBI clarity. *The Economic Times* reported in September 2016 that MeitY had formally written to RBI seeking explicit regulatory recognition.[^12] The delay was significant — the first two years of eSign's existence saw limited traction precisely because its most natural consumer (the banking system) was awaiting regulatory comfort.
 
-2. **Ecosystem immaturity**: In 2015, only three CAs — eMudhra, C-DAC, and NSDL e-Gov — had operational eSign services. UIDAI's authentication infrastructure was still scaling, and the ASP ecosystem (companies integrating eSign into their products) was virtually non-existent.
+2. **Ecosystem immaturity**: In 2015, only a handful of CAs offered operational eSign services. UIDAI's authentication infrastructure was still scaling, and the ASP ecosystem (companies integrating eSign into their products) was virtually non-existent.
 
-The first major breakthrough came from **Income Tax Department** and **MCA-21**, which accepted Aadhaar eSign for electronic filing of income tax returns and corporate documents respectively. By late 2016, over 1 million documents had been eSigned — almost entirely government filings.[^13]
+The first major breakthrough came from **Income Tax Department** and **MCA-21**, which accepted Aadhaar eSign for electronic filing of income tax returns and corporate documents respectively. By late 2016, eSign was being used for Income Tax and MCA-21 filings — almost entirely government traffic.[^13]
 
 ### * ELI6 — Explain Like I'm 6 (Plus Positive/Negative Analysis)
 
@@ -150,7 +154,7 @@ On a specific day — 28 January 2015 — the government officially said: *"You 
 
 **[+] The Positive — What Works Well**
 
-- **The GSR 61(E) mechanism was surgical and fast**: A 4-page gazette notification created a market that now enables billions of transactions a year. Compare this with the EU's eIDAS — a comprehensive regulation that took years to negotiate and implement. India's approach of "lay the legal foundation first with a broad statute, then enable specific techniques through executive notification" proved far more agile.
+- **The GSR 61(E) mechanism was surgical and fast**: A 4-page gazette notification created a market that now enables billions of transactions a year. Compare this with the EU's electronic Identification, Authentication and Trust Services (eIDAS) framework — a comprehensive regulation that took years to negotiate and implement. India's approach of "lay the legal foundation first with a broad statute, then enable specific techniques through executive notification" proved far more agile.
 - **Backward compatibility was smart engineering**: By issuing Section 3-style DSC certificates through a Section 3A process, eSign was immediately usable in all existing systems expecting traditional DSCs. No one had to redesign their verification software. This bridging decision avoided the classic "new standard vs. legacy system" standoff that kills many tech transitions.
 - **The cross-agency coordination (MeitY + CCA + UIDAI) was rare and effective**: Three different government bodies aligning their processes, API specs, and timelines to launch a single service in six months (Jan–Jun 2015) is unusually efficient by Indian government standards.
 - **Rules were comprehensive from day one**: The eSign Rules 2015 covered HSMs, audit trails, certificate profiles, consent requirements, and ASP onboarding — all before a single commercial transaction. The regulatory framework was not retrofitted after problems emerged.
@@ -158,7 +162,7 @@ On a specific day — 28 January 2015 — the government officially said: *"You 
 **[-] The Negative — What's Wrong or Missing**
 
 - **Two years lost to RBI inertia**: MeitY had to formally write to RBI in September 2016 seeking an endorsement. The delay meant 2015–2017 were essentially wasted years for eSign's growth. A pre-launch inter-regulatory MoU between MeitY, RBI, IRDAI, and SEBI would have avoided this.
-- **The FIPS 140-2 Level 3 HSM requirement was and remains expensive**: Mandating hardware-grade key storage for every ESP created a high entry barrier that reduced competition. Smaller CAs could not afford the HSM infrastructure, concentrating the market in a few well-capitalised players.
+- **The FIPS 140-2 Level 3 Hardware Security Module (HSM) requirement was and remains expensive**: Mandating hardware-grade key storage for every ESP created a high entry barrier that reduced competition. Smaller CAs could not afford the HSM infrastructure, concentrating the market in a few well-capitalised players.
 - **No mobile-first design in early specs**: The 2015 rules assumed desktop browsers with ActiveX/browser plugins — the same assumption that made DSCs hard to use. The eSign API was not mobile-optimised until v3.0 (2017–2018), wasting the mobile-first opportunity in a country where most internet users access via phone.
 - **ASP onboarding was (and is) bureaucratic**: CERT-In audit, Non-Judicial stamp duty, Non-Disclosure Agreements, UAT in sandbox, go-live checklist — the setup process for an ASP involves 8-10 steps and typically takes 3-6 months. This friction limited the platform's growth in its critical early years.
 - **No public launch, no marketing**: The government effectively launched eSign through gazette notifications — not a public campaign, not developer outreach, not industry roadshows. Adoption was left to organic discovery, which is why only government portals used it for the first two years.
@@ -166,6 +170,8 @@ On a specific day — 28 January 2015 — the government officially said: *"You 
 ---
 
 # Chapter 3: Technical Architecture — How eSign Actually Works
+
+**In plain language:** Every eSign transaction moves through four parties: the app you are using, an eSign service provider, a certifying authority, and UIDAI for the identity check. The app hashes the document and sends the hash along with your Aadhaar number; UIDAI sends an OTP (or takes a fingerprint or face scan), and on success issues a digitally signed e-KYC record. The certifying authority then issues a short-lived certificate tied to that single signing event, and the service provider uses its private key to stamp the document before destroying it. The result is a PDF that any standard viewer can verify, with a timestamp and a full certificate chain.
 
 ### 3.1 The Stakeholder Model
 
@@ -208,7 +214,7 @@ UIDAI (Aadhaar e-KYC API)
 
 ### 3.2 The Full eSign Flow — Step by Step
 
-The eSign protocol involves an **asynchronous request-response** pattern over HTTPS. Here is the canonical flow per eSign API v3.2 (September 2019), the current standard:[^14]
+The eSign protocol involves an **asynchronous request-response** pattern over HTTPS. Here is the canonical flow per eSign API v3.2 (September 2019), the published API specification at the time of writing:[^14]
 
 **Step 1: User Initiation**
 The signer, having accessed a document on an ASP's interface, clicks "Sign using Aadhaar eSign." They enter their Aadhaar number (12-digit VID or Aadhaar number) and confirm consent.
@@ -217,7 +223,7 @@ The signer, having accessed a document on an ASP's interface, clicks "Sign using
 The ASP's backend computes a **SHA-256 hash** of the document bytes (`hash`), creates a signing request payload containing the hash, the user's Aadhaar number (or VID), a transaction ID, and callback URL, and sends it to the ESP's eSign API endpoint over HTTPS.
 
 **Step 3: ESP Initiates Authentication**
-The ESP validates the request and calls UIDAI's **e-KYC API** with the Aadhaar number. UIDAI sends an **OTP** to the signer's Aadhaar-registered mobile number. If biometric authentication is preferred (using UIDAI's registered fingerprint/iris scanners), the OTP step is bypassed — but OTP is the dominant mode (~85% of eSign authentications as of 2025).
+The ESP validates the request and calls UIDAI's **e-KYC API** with the Aadhaar number. UIDAI sends an **OTP** to the signer's Aadhaar-registered mobile number. If biometric authentication is preferred (using UIDAI's registered fingerprint/iris scanners), the OTP step is bypassed — but OTP is the dominant mode in practice.
 
 **Step 4: User Authentication**
 The signer enters the OTP on the ASP's interface (or provides biometric). The ASP forwards the OTP (or authentication PID — Personal Identity Data) to the ESP, which submits it to UIDAI's authentication API.
@@ -226,7 +232,7 @@ The signer enters the OTP on the ASP's interface (or provides biometric). The AS
 UIDAI validates the OTP/biometric and returns a cryptographically signed **e-KYC XML response**. This XML contains:
 - **Demographic data**: Name, date of birth, gender, address (phone and email if consent was given)
 - **Photo**: JPEG base64-encoded
-- **PID block**: Encrypted with AES-256, wrapped with UIDAI's RSA-2048 public key
+- **PID block**: Encrypted with AES-256, wrapped with UIDAI's RSA-2048 public key.[^14]
 - The entire response is digitally signed by UIDAI
 
 **Step 6: ESP Requests Certificate**
@@ -316,6 +322,8 @@ When you sign a paper document, the ink on the paper is the proof that you signe
 
 # Chapter 4: The Ecosystem — Certifying Authorities and Service Providers
 
+**In plain language:** India's eSign market has a small number of licensed certifying authorities, a smaller group empanelled to run eSign services, and thousands of application providers — banks, lenders, insurers, government portals — building it into their apps. eMudhra is the largest by volume and the only listed player, followed by government-aligned providers such as C-DAC and Protean. Prices have fallen from tens of rupees per signature in the early years to single digits at high volumes, though the published numbers are illustrative rather than official. The market is concentrated, and that concentration is both what makes the service cheap and what makes competition concerns worth watching.
+
 ### 4.1 Market Structure
 
 India's eSign ecosystem operates under a **CCA-licensing pyramid**:[^16]
@@ -331,20 +339,18 @@ The market for digital signatures in India was valued at approximately **USD 190
 
 #### eMudhra Limited (Market Leader)
 
-eMudhra is India's largest Certifying Authority and the dominant eSign Service Provider, with an estimated 45-50% market share in the digital signature space.[^18] Key data points:
+eMudhra is India's largest listed Certifying Authority by revenue.[^18] Key data points:
 
 - **Revenue**: ₹713 crore in FY2026 (35% YoY growth); net profit ₹110 crore
-- **Daily eSign transactions**: 350,000+ through its emSigner platform
-- **Total signatures issued**: 100 million+
 - **Enterprise mix**: Enterprise Solutions 59% of revenue; Trust Services (DSC + eSign) the remainder
-- **International**: 64% of revenue from outside India; acquisitions include Crypta Labs (UK, post-quantum) and PrimeSign (Switzerland, eIDAS)
+- **International**: 64% of revenue from outside India; in June 2025 it acquired a 51% controlling stake in Austria's Cryptas International GmbH, including the EU eIDAS-qualified trust service provider PrimeSign.[^50]
 - **Regulatory**: CCA-licensed CA; empanelled ESP; licensed TSA
 
 eMudhra's emSigner platform is the most widely integrated eSign solution in India's BFSI sector, with direct integrations into core banking systems, loan origination platforms, and insurance policy administration systems.[^19]
 
 #### C-DAC (Centre for Development of Advanced Computing)
 
-C-DAC operates the **e-Hastakshar** eSign service, one of the two government-backed eSign providers alongside Protean. C-DAC is a R&D organisation under MeitY and plays a dual role — as a CA (licensed since 2001) and as an eSign service provider.[^20] Key points:
+C-DAC operates the **e-Hastakshar** eSign service, one of the two government-backed eSign providers alongside Protean. C-DAC is a R&D organisation under MeitY and plays a dual role — as a CA (licensed since the early 2000s) and as an eSign service provider.[^20] Key points:
 
 - e-Hastakshar is deployed across central government e-services, state government portals, and DigiLocker
 - Popular for citizen-facing e-Governance services where cost cannot be passed to the user
@@ -354,10 +360,10 @@ C-DAC operates the **e-Hastakshar** eSign service, one of the two government-bac
 
 Protean, historically NSDL e-Gov, is the second major government-aligned eSign provider. Its eSign service is deeply integrated into:
 
-- **Income Tax e-filing** (over 80% of eSigned ITRs)[^21]
+- **Income Tax e-filing**
 - **MCA-21 corporate filings**
 - **GST portal** (e-invoice signing)
-- **EPFO** and other social security services
+- **Employees' Provident Fund Organisation (EPFO)** and other social security services
 
 Protean's institutional trust — built over two decades of managing India's tax and corporate filing infrastructure — gives it an entrenched position in government-adjacent signing workflows.
 
@@ -378,7 +384,7 @@ eSign pricing in 2026 reflects a market that has matured significantly from its 
 | Volume Tier | Per-Signature Cost | Typical Use Case |
 |-------------|-------------------|------------------|
 | Sub-500/month | ₹15–₹25 | Small businesses, legal firms |
-| 500–10,000/month | ₹8–₹15 | Mid-size NBFCs, insurers |
+| 500–10,000/month | ₹8–₹15 | Mid-size non-banking financial companies (NBFCs), insurers |
 | 10,000–50,000/month | ₹5–₹8 | Large lenders, government portals |
 | 50,000+/month | ₹3–₹7 | Enterprise, platform deals |
 
@@ -413,6 +419,8 @@ There are a few special companies that the government has licensed to make "digi
 ---
 
 # Chapter 5: Legal Framework and Evidentiary Status
+
+**In plain language:** eSign stands on a stack of laws: the IT Act 2000 and its 2008 amendment, the eSign Rules of 2015, the Aadhaar Act and its authentication regulations, and the evidence law now found in the Bharatiya Sakshya Adhiniyam 2023. Sections 3A and 5 give electronic signatures legal recognition, while the First Schedule still carves out wills, trusts, powers of attorney, property transfers and most negotiable instruments. The evidence provisions are the practical heart of the matter: a secure electronic signature is presumed to belong to the signer and not to have been altered, which shifts the burden of proof onto whoever challenges the document. In exchange, the challenger gets the procedural requirements — including the electronic-evidence certificate — to test whether the record was produced properly.
 
 ### 5.1 The Statutory Architecture
 
@@ -492,17 +500,14 @@ The evidentiary treatment of eSign documents is governed by the **Indian Evidenc
 **Section 65B (Evidence Act) / Section 63 (BSA) — Admissibility of Electronic Records:**
 Electronic records containing eSign signatures are admissible as documentary evidence if accompanied by a certificate under Section 65B (Evidence Act) or Section 63 (BSA) identifying the electronic record and describing the manner of production. *Anvar P.V. v. P.K. Basheer* (2014) held that a 65B certificate is mandatory for admissibility — verbal evidence alone is insufficient.[^25]
 
-**Section 85B (Evidence Act) / Section 74 (BSA) — Presumption as to Electronic Records:**
-*"In any proceedings involving a secure electronic record, the Court shall presume, unless contrary is proved, that the secure electronic record has not been altered since the specific point of time to which the secure status relates."*
+**Sections 85B and 67A (Evidence Act) / Section 86 (BSA) — Presumptions as to Electronic Records and Signatures:**
+The BSA consolidates the old sections 85B and 67A into Section 86. *"In any proceeding involving a secure electronic record, the Court shall presume unless contrary is proved, that the secure electronic record has not been altered since the specific point of time to which the secure status relates."* Section 86(2) adds that a secure electronic signature is presumed to be *"affixed by subscriber with the intention of signing or approving the electronic record"*.
 
-Because eSign produces a secure electronic record (Section 15 IT Act), Section 85B creates a **rebuttable presumption of integrity** — the burden shifts to the party challenging the document to prove tampering.
-
-**Section 67A (Evidence Act) / Section 78 (BSA) — Presumption as to Secure Digital Signatures:**
-*"In any proceedings involving a secure digital signature, the Court shall presume, unless contrary is proved, that the secure digital signature is affixed by the subscriber with the intention of signing or approving the electronic record."*
+Because eSign produces a secure electronic record (Section 15 IT Act), Section 86 creates a **rebuttable presumption of integrity and of signatory intent** — the burden shifts to the party challenging the document to prove tampering.
 
 This is the most important evidentiary presumption for eSign: **the signature is presumed to belong to the signer**. The party alleging forgery must prove it — not the party relying on the signature.
 
-**Section 47A (Evidence Act) / Section 58 (BSA) — Opinion of Certifying Authority:**
+**Section 47A (Evidence Act) / Section 41(2) (BSA) — Opinion of Certifying Authority:**
 The opinion of the CCA-licensed Certifying Authority that issued the electronic signature certificate is admissible on the question of the electronic signature's validity.
 
 ### 5.5 The Practical Effect: Burden of Proof Shifts
@@ -540,12 +545,14 @@ When you sign something with eSign, the law treats it as seriously as if you sig
 
 **No appellate court has ruled on eSign's evidentiary weight in a contested case:** The presumptions (Sections 85B, 67A, 47A) are rebuttable — they shift the burden but do not guarantee outcome. There has been no Supreme Court case specifically examining the evidentiary weight of an Aadhaar eSign signature in a disputed transaction. The case law is limited to procedural acceptance of eSign documents for filing (Delhi HC, Kerala HC) — not evidentiary evaluation.
 
-**The DPDP Act and IT Act have overlapping, uncoordinated enforcement:** The DPDP Act (2023) creates a Data Protection Board that can impose penalties of up to ₹250 crore for data breaches involving Aadhaar data collected through eSign. But the IT Act (2000) already provides for compensation and penalties under Section 43A. There is no guidance on which regime takes precedence, whether penalties can be cumulative, or how an entity should handle a breach notification that triggers both statutes. This regulatory overlap creates legal uncertainty for every ESP and ASP.
+**The DPDP Act and IT Act have overlapping, uncoordinated enforcement:** The Digital Personal Data Protection Act, 2023 (DPDP Act) creates a Data Protection Board that can impose penalties of up to ₹250 crore under its Schedule for failures to take reasonable security safeguards, including for Aadhaar data collected through eSign. But the IT Act (2000) already provides for compensation and penalties under Section 43A. There is no guidance on which regime takes precedence, whether penalties can be cumulative, or how an entity should handle a breach notification that triggers both statutes. This regulatory overlap creates legal uncertainty for every ESP and ASP.
 
 
 ---
 
 # Chapter 6: The Supreme Court and Aadhaar
+
+**In plain language:** Two Supreme Court judgments set the ground rules for Aadhaar and therefore for eSign. Puttaswamy I in 2017 made privacy a fundamental right and gave courts a proportionality test for identity systems. Puttaswamy II in 2018 upheld the Aadhaar Act but struck down Section 57, which had let any private entity demand Aadhaar authentication, read down the national-interest disclosure clause, and quashed mandatory linking of bank accounts and mobile numbers. For eSign the lesson is that Aadhaar-based signing must remain voluntary and consent-based. How far that logic reaches is still unsettled: the money-bill question was sent to a larger bench and remains unresolved.
 
 ### 6.1 Puttaswamy I (2017) — Privacy as a Fundamental Right
 
@@ -572,7 +579,7 @@ This was the most significant change. Section 57 of the Aadhaar Act had allowed 
 - Private schools could not insist on Aadhaar for admissions
 - And critically for eSign: **private-sector use of Aadhaar authentication for signing must be voluntary, not mandatory**
 
-The Court reasoned that *"the use of Aadhaar by an individual, even in matters where it is lawful, must be with her informed consent"* — a formulation that anticipated the consent architecture of the DPDP Act, 2023.
+The Court reasoned that even lawful use of Aadhaar by an individual must rest on her informed consent — a formulation that anticipated the consent architecture of the DPDP Act, 2023.[^30]
 
 **Read down Section 33(2):**
 The provision allowing disclosure of Aadhaar information in "national interest" was narrowed — disclosure requires a court order, and the affected individual must be given notice.
@@ -592,7 +599,7 @@ The Puttaswamy framework had three direct consequences for eSign:
 
 ### 6.4 The Money Bill Challenge (Pending)
 
-A challenge to the Aadhaar Act's passage as a **Money Bill** (Article 110) is pending before the Supreme Court as of 2026. If the Court holds that the Aadhaar Act was incorrectly passed as a Money Bill, the entire statutory framework — including the authentication and e-KYC provisions that underpin eSign — could be affected. The challenge was referred to a larger bench in 2024 and is expected to be heard in 2026–2027.[^31]
+A challenge to the Aadhaar Act's passage as a **Money Bill** (Article 110) is pending before the Supreme Court as of 2026. If the Court holds that the Aadhaar Act was incorrectly passed as a Money Bill, the entire statutory framework — including the authentication and e-KYC provisions that underpin eSign — could be affected. The Money Bill question was referred to a larger bench in *Rojer Mathew v. South Indian Bank* (November 2019); as of 2026 that reference remains pending.[^31]
 
 
 ### * ELI6 — Explain Like I'm 6 (Plus Positive/Negative Analysis)
@@ -612,7 +619,7 @@ The Supreme Court made two huge decisions about Aadhaar that affect eSign. First
 
 **The Puttaswamy II framework creates ambiguity for B2B and government eSign uses:** The judgment struck down private-sector mandatory Aadhaar. But what about government agencies requiring eSign for service delivery? What about B2B contracts where both parties agree to eSign but one party has no alternative authentication mechanism? The Court did not address these scenarios, and no post-Puttaswamy clarification has resolved them.
 
-**The pending Money Bill challenge creates existential uncertainty:** If the Supreme Court holds that the Aadhaar Act was incorrectly passed as a Money Bill, the entire statutory basis for eSign (which depends on the Aadhaar Act's authentication provisions) could be undermined. This is not a theoretical risk — the challenge was referred to a larger bench in 2024. Every ASP and ESP operating today faces the possibility that the legal foundation of their business model could be invalidated.
+**The pending Money Bill challenge creates existential uncertainty:** If the Supreme Court holds that the Aadhaar Act was incorrectly passed as a Money Bill, the entire statutory basis for eSign (which depends on the Aadhaar Act's authentication provisions) could be undermined. This is not a theoretical risk — the challenge was referred to a larger bench in 2019. Every ASP and ESP operating today faces the possibility that the legal foundation of their business model could be invalidated.
 
 **The proportionality burden on government is not being enforced:** Puttaswamy II requires that any government measure involving Aadhaar authentication must be proportionate. But the government has not published proportionality assessments for eSign adoption mandates in specific sectors (insurance policies, GST filings, company registration). Without transparent assessment, the constitutional safeguard remains theoretical.
 
@@ -622,6 +629,8 @@ The Supreme Court made two huge decisions about Aadhaar that affect eSign. First
 ---
 
 # Chapter 7: Other Key Court Cases
+
+**In plain language:** Courts have generally treated electronically signed documents as valid, though the case law is thinner than press releases suggest. Anvar P.V. v. P.K. Basheer (2014) is the anchor: an electronic record needs the statutory certificate under Section 65B of the Evidence Act (now Section 63 of the Bharatiya Sakshya Adhiniyam) to be admitted. High Courts have built e-filing rules around digital signatures, and Kerala amended its civil rules to allow e-signed vakalaths and affidavits. Tribunals have accepted that they can verify disputed signatures, but no Supreme Court decision yet tests what happens when a signer says their OTP was stolen. The acceptance is procedural so far, not a ruling on how much weight an eSign signature carries in a contested case.
 
 ### 7.1 Anvar P.V. v. P.K. Basheer (2014) — Electronic Evidence Admissibility
 
@@ -638,43 +647,32 @@ For eSign documents, this means:
 
 The practical implication: legal teams must ensure that eSign platform logs are structured to support easy 65B certification. ESPs like eMudhra and Protean now provide automated audit log export for this purpose.
 
-### 7.2 Delhi High Court — E-Filing and Electronically Signed Documents (~2021)
+### 7.2 Delhi High Court — E-Filing of Electronically Signed Documents
 
-The Delhi High Court, through its **Original Side Rules, 2018** (Rule 24), permitted the filing of electronically signed documents in commercial suits and civil proceedings. In a series of decisions between 2020 and 2022, the Court clarified:[^32]
+The Delhi High Court's e-filing framework is set out in the **Delhi High Court (Original Side) Rules, 2018** and its Annexure C practice directions: documents filed through the e-filing system must be digitally signed by the advocate or party.[^32] Separately, Chapter XI Rule 24 of the Rules governs tender of electronic records — requiring a CD/DVD or other medium encrypted with a hash value, with the hash disclosed in a separate memorandum signed by the party as an affidavit.
 
-- Documents signed with Aadhaar eSign are valid for e-filing
-- The signature must be accompanied by a hash-value authentication
-- The document must be submitted on encrypted media or through the court's e-filing portal
-- An affidavit confirming the electronic signature's validity must be filed alongside
+In 2021 the Court permitted the filing of a plaint carrying an electronic signature, relying on Rule 24 and the e-filing practice directions.[^32] The practice remains procedural: e-filing systems accept digital signatures, while the authenticity of a disputed eSigned document is still left to evidence law.
 
-This was a breakthrough for commercial litigation. Previously, litigants were required to file wet-signed paper copies — creating delays and logistical costs for cross-city filings.
+### 7.3 Kerala High Court — eSigning Affidavits and Vakalaths
 
-### 7.3 Kerala High Court — eSigning Affidavits and Vakalaths (~2024)
+The Kerala High Court amended its **Civil Rules of Practice** to permit electronic signatures on **vakalaths** (Rule 19, Form 1B) and **affidavits** (Rule 77 proviso, Form 4A): the party signs with an electronic signature, the advocate countersigns the vakalath electronically, and the affidavit must be authenticated after verifying the deponent's identity and the signature's validity.[^33] Because affidavits are sworn statements with a higher formal standard than ordinary contracts, the amendments signal judicial comfort with eSign beyond commercial agreements.
 
-The Kerala High Court went further, explicitly permitting the use of Aadhaar eSign for **affidavits and vakalaths** (the formal documents authorising advocates to represent clients).[^33] The Court held:
+In a subsequent ruling, the Kerala High Court held that a plaint and vakalath carrying an electronic signature cannot be refused a suit number merely because the court lacks the means to verify the signature.[^34]
 
-> *"The advancement of technology and the enactment of the Information Technology Act, 2000, including the amendments thereto, have made it possible for affidavits to be sworn or affirmed digitally... The use of Aadhaar eSign for this purpose is legally valid."*
+### 7.4 NCLT — Signature Verification
 
-This judgment is significant because affidavits — sworn statements — carry a higher evidentiary standard than ordinary contracts. The Court's recognition of eSign for sworn documents signals a growing judicial comfort with the technology.
+In **Archana Kandarp Amin v. Deepak Madhusudanbhai Shah** (NCLT Ahmedabad, 2025), the Tribunal held that it has the power under Section 424 of the Companies Act, 2013 and Sections 65 and 72 of the Bharatiya Sakshya Adhiniyam, 2023 to verify the original signature on a document by comparing it with the signature of the person concerned.[^35] The decision concerns signature verification generally, not Aadhaar eSign specifically, but it confirms that tribunals will examine signature authenticity on the merits.
 
-### 7.4 South Eastern Coalfields v. STC (2021)
+Consistency remains an issue: some tribunals demand physical copies or additional Section 63 BSA certificates while others accept digitally signed PDFs. NCLT e-filing rules have moved toward eSign, but bench-level discretion persists.
 
-The Delhi High Court, in **M/s South Eastern Coalfields v. State Trading Corporation**, accepted eSigned documents in a multi-crore commercial dispute involving a contract for coal supply. The Court noted that the eSign signature was verified through the CA's OCSP responder and directed the parties to proceed on the basis that the document was validly executed.[^34]
-
-### 7.5 NCLT Rulings and Signature Verification
-
-The National Company Law Tribunal (NCLT) has addressed eSign in the context of the **Insolvency and Bankruptcy Code (IBC)** . In several cases — notably under Section 424 of the Companies Act, 2013 — NCLT benches have confirmed their power to verify electronic signatures on documents, including eSign signatures.[^35]
-
-However, consistency remains an issue. Some NCLT benches demand a physical copy or an additional 65B certificate, while others accept the digitally signed PDF as sufficient. The NCLT's e-filing rules have progressively moved toward accepting eSign, but bench-level discretion persists.
-
-### 7.6 Emerging Pattern
+### 7.5 Emerging Pattern
 
 Across all courts and tribunals, the pattern is clear: **judicial acceptance of Aadhaar eSign is increasing**, driven by:
 
 - Growing familiarity with digital signatures among judges
 - The statutory presumptions in the IT Act and Evidence Act/BSA
 - The Supreme Court's own use of digital courtrooms (e.g., video conferencing, e-filing)
-- The practical impossibility of requiring physical signatures for the volume of filings in Indian courts (over 5 crore pending cases as of 2025)
+- The practical impossibility of requiring physical signatures for the volume of filings in Indian courts
 
 The remaining friction points — inconsistent 65B certificate requirements, bench-level discretion in NCLT, and the First Schedule exclusions — are narrowing but not yet eliminated.
 
@@ -682,11 +680,11 @@ The remaining friction points — inconsistent 65B certificate requirements, ben
 ### * ELI6 — Explain Like I'm 6 (Plus Positive/Negative Analysis)
 
 **What this chapter means in simple words:**
-Several courts across India have said that eSign documents are valid and can be used in legal cases. The Delhi High Court said you can file eSigned documents in court cases. The Kerala High Court said you can even eSign sworn statements (affidavits). A company law tribunal (NCLT) has the power to check if eSign signatures are genuine. But some court benches still ask for paper copies — so acceptance is still growing, not yet universal.
+Several courts across India have said that eSign documents are valid and can be used in legal cases. The Delhi High Court said you can file eSigned documents in court cases. The Kerala High Court said you can even eSign sworn statements (affidavits). A company law tribunal (NCLT) has said it can verify whether a signature on a document is genuine. But some court benches still ask for paper copies — so acceptance is still growing, not yet universal.
 
 **[+] The Positive — What Works Well**
 
-**The judicial direction is definitively pro-eSign:** No Indian court has rejected an Aadhaar eSign signature as invalid per se. The Delhi High Court (e-filing), Kerala High Court (affidavits), and multiple NCLT benches have all accepted eSign documents. The direction of travel is clear: courts are accommodating digital signatures, not resisting them.
+**The judicial direction is pro-eSign:** No Indian court has rejected an Aadhaar eSign signature as invalid per se. The Delhi High Court's e-filing rules, the Kerala High Court's e-signature amendments for affidavits and vakalaths, and the NCLT's signature-verification ruling all treat electronic signatures as ordinary evidence rather than suspect technology. The direction of travel is clear: courts are accommodating digital signatures, not resisting them.
 
 **The Anvar P.V. standard provides clear, predictable procedure for electronic evidence:** The requirement of a Section 65B certificate — while it can be a litigation trap — provides a clear, predictable standard for admitting electronic records. Every eSign document can be accompanied by a 65B certificate from the ESP, and if done correctly, the document is admissible. The alternative (case-by-case evidentiary evaluation) would create far more uncertainty.
 
@@ -711,11 +709,13 @@ Several courts across India have said that eSign documents are valid and can be 
 
 # Chapter 8: Transaction Data and Growth Trajectory
 
+**In plain language:** India does not publish a standalone eSign transaction count, so this chapter reads the volume through e-KYC and UIDAI dashboard data and through company disclosures. The trend is steep: Aadhaar authentication and e-KYC volumes keep rising, face authentication grew far faster than fingerprint or OTP, and the cost per signature has fallen to a few rupees at scale. Those are estimates built from proxies, not official eSign figures, and the chapter says so. The data also exposes a gap: for a service meant to be public infrastructure, the absence of a published eSign count is a transparency problem.
+
 ### 8.1 The Data Challenge
 
 Aadhaar eSign-specific transaction volumes are not published as a standalone UIDAI or CCA statistic — eSign volumes are embedded within the broader **e-KYC authentication** category. However, because every eSign transaction requires an e-KYC authentication, and e-KYC volumes are published, the relationship provides a reliable proxy.
 
-In 2025–2026, industry estimates suggest that **eSign represents approximately 2–4% of all e-KYC transactions**, based on disclosures from listed ESPs (eMudhra's daily eSign volume of 350,000 ÷ monthly e-KYC of ~47 crore = ~2.2%).[^36]
+No official eSign-to-e-KYC ratio is published. As an order-of-magnitude calculation (our estimate, not a statistic): a company-disclosed daily eSign volume of about 350,000 works out to roughly 1.05 crore a month, which against ~47 crore monthly e-KYC in November 2025 is under 3 per cent.[^36]
 
 ### 8.2 Aadhaar Ecosystem — Top-Line Numbers
 
@@ -762,13 +762,13 @@ At scale, eSign is now **cost-competitive with paper** — a signed A4 page on s
 
 ### 8.5 Digital Signature Market Size
 
-India's digital signature market (spanning DSC, eSign, and other electronic signature methods) was estimated at:
+India's digital signature market (spanning DSC, eSign, and other electronic signature methods) was estimated by market-research firms at:[^17][^37]
 
 - **2024**: USD ~190 million
 - **2025**: USD ~242 million (projected, ~27% growth)
 - **2032**: USD ~1.35 billion (projected, ~27.5% CAGR)
 
-**Regional split (2024):** North India led with ~31% market share, driven by government digitisation and the concentration of financial institutions in Delhi and Noida.[^37]
+**Regional split (2024):** One industry report put North India's share at ~31%, driven by government digitisation and the concentration of financial institutions in Delhi and Noida.[^37]
 
 
 ### * ELI6 — Explain Like I'm 6 (Plus Positive/Negative Analysis)
@@ -780,7 +780,7 @@ eSign is growing very fast. The number of Aadhaar e-KYC transactions (which eSig
 
 **The growth trajectory confirms product-market fit:** e-KYC growth of 24% YoY (with eSign as a meaningful subset) signals that the service is not just growing — it is compounding. The adoption is organic, driven by genuine transactional demand (loans, insurance, filings) rather than government mandate or artificial incentives. This is the mark of a product that solves a real problem.
 
-**Face authentication's 135% YoY growth is transformative for inclusion:** The 6x increase in face authentication (4.61 Cr → 28.29 Cr in 17 months) suggests that the barrier to eSign for users with worn fingerprints or no registered mobile is being addressed. Face auth requires no physical touch, no OTP, just a smartphone camera. If this trajectory continues, face auth could become the dominant eSign authentication mode by 2028.
+**Face authentication's 135% YoY growth matters for inclusion:** The 6x increase in face authentication (4.61 Cr → 28.29 Cr in 17 months) suggests that the barrier to eSign for users with worn fingerprints or no registered mobile is being addressed. Face auth requires no physical touch, no OTP, just a smartphone camera. If this trajectory continues, face auth could become the dominant eSign authentication mode by 2028.
 
 **The cost floor (₹3/signature) makes eSign accessible to small-ticket transactions:** At ₹3 per signature, eSign costs less than a postage stamp. This enables use cases that were previously uneconomical — micro-loans of ₹1,000–₹5,000, recurring mandate signings for small savings, etc. The cost has followed a classic technology adoption curve (high → volume-driven drop → mass adoption).
 
@@ -799,6 +799,8 @@ eSign is growing very fast. The number of Aadhaar e-KYC transactions (which eSig
 
 # Chapter 9: Use Cases Across Sectors
 
+**In plain language:** eSign is used most heavily in digital lending — loan agreements, mandates and e-KYC — followed by insurance policies, mutual fund paperwork, government filings and court e-filing. Regulators in each sector have pushed adoption at different speeds: the RBI's digital lending guidelines, IRDAI's move to electronic policies and SEBI's paperless servicing rules each shape how signing is done. Rural and assisted lending is the hard case, where connectivity, fingerprint failures, OTP dependence and agent-assisted flows create risks that a software update cannot fix. The chapter argues the ecosystem is built for businesses signing with customers, not for consumers signing on their own terms.
+
 ### 9.1 Banking and Financial Services
 
 eSign's largest sectoral adopter is banking — specifically, the **digital lending workflow**. A full digital loan lifecycle looks like:
@@ -807,11 +809,11 @@ eSign's largest sectoral adopter is banking — specifically, the **digital lend
 2. **eAgreement**: Loan terms displayed on-screen
 3. **eSign**: Borrower signs the loan agreement using Aadhaar eSign
 4. **eDisbursement**: Loan credited to account (often via UPI/IMPS)
-5. **eMandate**: NACH auto-debit mandate signed via eSign
+5. **eMandate**: National Automated Clearing House (NACH) auto-debit mandate signed via eSign
 
 The **RBI's Digital Lending Guidelines** (effective 2022, fully implemented by 2024) explicitly require that digital loan agreements be executed with "a valid electronic signature under the IT Act." This regulatory mandate drove widespread eSign adoption across banks (HDFC, ICICI, SBI, Axis), NBFCs (Bajaj Finserv, Tata Capital), and fintech lenders (Cred, KreditBee, Slice).
 
-Industry estimates in 2025 indicate that **over 60% of all new retail loans in India** — personal loans, credit cards, consumer durables — are executed through some form of eSign, with Aadhaar eSign accounting for the majority.[^38]
+Practitioners widely describe eSign as the default signing method for most new retail loans — personal loans, consumer durables, BNPL — though no official published figure exists.[^38]
 
 ### 9.2 Insurance
 
@@ -833,7 +835,7 @@ The **Association of Mutual Funds in India (AMFI)** and **Securities and Exchang
 - **Switch, redemption, and SIP registration** documents
 - **SEBI-required attestations** for non-individual investors
 
-The shift to electronic signatures in capital markets has been accelerated by SEBI's circular mandating paperless investor servicing (effective 2025).
+SEBI and AMFI have issued well over a decade of circulars encouraging digital investor servicing, and eSign is now standard across online mutual fund platforms.
 
 ### 9.4 Government e-Services
 
@@ -843,12 +845,12 @@ Government services were eSign's earliest and most enduring use case:[^21]
 |---------|----------------------|--------|
 | Income Tax Return filing | ~5 crore (peak season) | CBDT |
 | MCA corporate filings | ~15 lakh | MCA-21 |
-| GST return e-invoicing | ~25 crore invoices | GSTN |
+| GST return e-invoicing | ~25 crore invoices | Goods and Services Tax Network (GSTN) |
 | EPFO claims | ~1 crore | EPFO |
 | DigiLocker document signing | ~5 crore | DigiLocker |
 | e-Procurement tenders | ~50 lakh | GeM, state portals |
 
-The **DigiLocker** integration is particularly notable — any document uploaded to DigiLocker can be signed with eSign, creating a digital notary equivalent for citizens. Over 26 crore registered DigiLocker users as of 2026 can sign documents directly through the platform.
+The **DigiLocker** integration is particularly notable — any document uploaded to DigiLocker can be signed with eSign, creating a digital notary equivalent for citizens. Any DigiLocker user can sign a document held in their locker directly through the platform.
 
 ### 9.5 Legal Filings and e-Courts
 
@@ -863,38 +865,38 @@ Progress has been uneven — some High Courts are fully eSign-enabled (Delhi, Ke
 
 ### 9.6 Rural Lending and Financial Inclusion
 
-eSign's most socially consequential use case may be **rural lending**. The **Reserve Bank Innovation Hub's Unified Lending Interface (ULI)** framework — launched in prototype in 2023, being scaled in 2025–2026 — integrates eSign as the default signing mechanism for agricultural and MSME loans.
+eSign's most socially consequential use case may be **rural lending**. The **Reserve Bank Innovation Hub's Unified Lending Interface (ULI)** framework — launched in prototype in 2023, being scaled in 2025–2026 — aims to standardise consent-based credit data flows for agricultural and MSME loans, with eSign positioned as the signing layer in the stack.
 
 Key challenges in the rural context:
 
 - **Low digital literacy**: Many rural borrowers transact through assisted channels (CSC centres, banking correspondents)
 - **Connectivity**: eSign flows designed for 4G/5G fail in 2G or offline environments
-- **OTP dependency**: ~15% of adult rural population lacks Aadhaar-linked mobile number
+- **OTP dependency**: a large rural minority lacks an Aadhaar-linked mobile number
 - **Biometric failure**: Higher failure rates among agricultural workers (worn fingerprints)
 
-Research in 2024–2025 documented seven key failure modes for eSign in rural NBFC lending, including: expired OTP windows, biometric scanner incompatibility, and agent-assisted eSign without proper consent recording.[^40]
+Practitioner accounts describe recurring failure modes for eSign in rural non-banking financial company (NBFC) lending, including expired OTP windows, biometric scanner incompatibility, and agent-assisted eSign without proper consent recording.[^40]
 
-The **Common Service Centres (CSC)** network — 500,000+ centres across India's villages — acts as an eSign intermediary. CSC operators (Village Level Entrepreneurs) assist users with the eSign flow using registered biometric devices. This assisted eSign model has been critical for adoption in states like Uttar Pradesh, Bihar, and Assam.
+The **Common Service Centres (CSC)** network acts as an eSign intermediary. CSC operators (Village Level Entrepreneurs) assist users with the eSign flow using registered biometric devices. This assisted eSign model has been critical for adoption in states like Uttar Pradesh, Bihar, and Assam.
 
 
 ### * ELI6 — Explain Like I'm 6 (Plus Positive/Negative Analysis)
 
 **What this chapter means in simple words:**
-eSign is used everywhere: banks use it for loan agreements, insurance companies use it for policy documents, mutual fund companies use it for investment forms, the government uses it for income tax returns and company filings, and courts use it for legal papers. The biggest use is digital lending — over 60% of new personal loans in India are now signed with eSign. But eSign struggles in rural areas where people may not have smartphones or reliable internet, so village centres (CSCs) help people sign documents with assisted digital services.
+eSign is used everywhere: banks use it for loan agreements, insurance companies use it for policy documents, mutual fund companies use it for investment forms, the government uses it for income tax returns and company filings, and courts use it for legal papers. The biggest use is digital lending — most new personal loans in India are now signed with eSign. But eSign struggles in rural areas where people may not have smartphones or reliable internet, so village centres (CSCs) help people sign documents with assisted digital services.
 
 **[+] The Positive — What Works Well**
 
-**The digital lending use case is mission-critical infrastructure:** Over 60% of new retail loans executed through eSign means the signature layer has become an operational necessity for Indian banking. This is not a "nice to have" technology — it is the backbone of India's credit expansion. If eSign went down for a week, the Indian lending industry would effectively stop.
+**The digital lending use case is mission-critical infrastructure:** eSign is now embedded in most new retail lending flows, which makes the signature layer an operational necessity for Indian banking. This is not a "nice to have" technology — it is the backbone of India's credit expansion. If eSign went down for a week, the Indian lending industry would effectively stop.
 
 **IRDAI's e-policy mandate (April 2024) was brilliantly timed:** By mandating electronic insurance policies at a point when eSign infrastructure was mature and proven, IRDAI created a step-change in adoption without the chaos of premature mandates. Insurance adds a high-volume, recurring signing need (every policy renewal = new signature) that will sustain long-term eSign growth.
 
-**The DigiLocker integration created a citizen-facing notary equivalent:** Any of India's 26+ crore DigiLocker users can sign documents directly through the platform. This removes the intermediary (bank, insurer, government portal) from the signing experience and puts the capability directly in citizens' hands. It is the closest India has to a consumer-facing eSign product.
+**The DigiLocker integration created a citizen-facing notary equivalent:** DigiLocker users can sign documents directly through the platform. This removes the intermediary (bank, insurer, government portal) from the signing experience and puts the capability directly in citizens' hands. It is the closest India has to a consumer-facing eSign product.
 
 **Government adoption created the credibility flywheel:** Income Tax → MCA → GST → EPFO → DigiLocker — each government adoption built trust and familiarity that made it easier for the next entity to adopt. By anchoring eSign in government services first (even at the cost of slow early growth), the ecosystem built the institutional trust that enabled later private-sector explosion.
 
 **[-] The Negative — What's Wrong or Missing**
 
-**Rural lending failures are structural, not incidental:** The seven documented failure modes for eSign in rural lending (OTP timeout, biometric failure, connectivity drops, agent coercion, consent bypass, device incompatibility, language barriers) are not fixable with software updates. They reflect a fundamental design assumption — smartphone, internet-connected, English-literate user — that does not hold for India's rural majority. The CSC workaround (assisted eSign) creates its own problems: reduced privacy, agent intermediation, consent dilution.
+**Rural lending failures are structural, not incidental:** The failure modes described above for eSign in rural lending (OTP timeout, biometric failure, connectivity drops, agent coercion, consent bypass, device incompatibility, language barriers) are not fixable with software updates. They reflect a fundamental design assumption — smartphone, internet-connected, English-literate user — that does not hold for India's rural majority. The CSC workaround (assisted eSign) creates its own problems: reduced privacy, agent intermediation, consent dilution.
 
 **The sectoral regulator approach creates fragmented rules:** RBI's Digital Lending Guidelines treat eSign differently than IRDAI's e-policy mandate. SEBI's mutual fund eSign rules differ from both. An ASP integrating eSign for a financial services company offering loans + insurance + investments must navigate three different regulatory interpretations of the same signing technology. This increases compliance costs without improving outcomes.
 
@@ -911,9 +913,11 @@ eSign is used everywhere: banks use it for loan agreements, insurance companies 
 
 # Chapter 10: Security, Privacy, and Data Protection
 
+**In plain language:** The cryptography under eSign — RSA-2048, hardware security modules, 30-minute session certificates — is sound. The weak points are around it: access-control failures like the 2018 Aadhaar breach, large identity-data leaks elsewhere, biometric authentication failing for manual workers and the elderly, and an OTP habit that excludes people without a registered mobile number. The Digital Personal Data Protection Act 2023 adds consent, purpose-limitation and penalty rules, but its board was still being set up in 2026. Face authentication has widened access; it has also introduced new failure modes and an unquantified deepfake risk. The chapter concludes the system's security depends on trusting UIDAI rather than on independently verified evidence.
+
 ### 10.1 Cryptographic Security Assessment
 
-The cryptographic core of eSign is robust:
+The cryptographic core of eSign is strong:
 
 - **RSA-2048** with SHA-256 — currently considered computationally secure against all known attack vectors (estimated 128-bit security level)
 - **HSM-based key generation and storage** — private keys never exist outside FIPS 140-2 Level 3 hardware
@@ -930,29 +934,31 @@ In January 2018, journalists from *The Tribune* purchased access to Aadhaar data
 **Impact on eSign:** While eSign's cryptographic layer was not compromised, the breach undermined public trust in any system relying on Aadhaar authentication. It demonstrated that security failures could occur at the human-API interface rather than at the cryptographic level.
 
 **2023 ICMR Breach:**
-An Indian Council of Medical Research (ICMR) database — containing Aadhaar-based personal information of 815 million people — was breached through a vulnerable API endpoint. The breach exposed the risk of Aadhaar data being aggregated across services without adequate security controls. Not eSign-specific, but the same authentication infrastructure that eSign relies on was compromised.[^42]
+An Indian Council of Medical Research (ICMR) database was reported in 2023 to have been exposed through a vulnerable API endpoint, with reports citing Aadhaar-based personal information of about 81.5 crore people. The reported breach illustrated the risk of Aadhaar-linked data being aggregated across services without adequate security controls. Not eSign-specific, but the same authentication infrastructure that eSign relies on was compromised.[^42]
 
 **CERT-In Incident Data:**
 
 | Year | Incidents Reported |
 |------|-------------------|
-| 2017 | 53,117 |
-| 2020 | 2,08,456 |
-| 2023 (Jan-Oct) | 13,20,000+ |
+| 2021 | 14,02,809 |
+| 2022 | 13,91,457 |
+| 2023 | 15,92,917 |
+| 2024 | 20,41,360 |
+| 2025 | 29,44,248 |
 
-The exponential increase reflects both India's growing digital footprint and the expanding attack surface — of which the Aadhaar authentication ecosystem is a part.
+Reported incidents have risen sharply — reflecting both India's growing digital footprint and better reporting — and the Aadhaar authentication ecosystem sits inside that expanding attack surface.[^52]
 
 ### 10.3 The DPDP Act, 2023 Compliance Requirements
 
 The **Digital Personal Data Protection Act, 2023 (DPDP Act)** — India's first comprehensive data protection law — has direct implications for eSign:
 
-**Consent (Section 6):**
+**Notice and consent (Sections 5–6):**
 Data fiduciaries (ASPs/ESPs collecting Aadhaar data through eSign) must provide:
 - Clear, specific notice about what data is being collected
 - Purpose for collection (the signing event)
 - Option to withdraw consent
 
-**Purpose Limitation (Section 7):**
+**Purpose limitation (Sections 6–7):**
 Data obtained through eSign authentication — name, address, photo — cannot be repurposed for marketing, profiling, or any use beyond the specific signing event. This codifies the *Puttaswamy II* principle.
 
 **Data Principal Rights (Sections 11–14):**
@@ -961,10 +967,10 @@ Aadhaar holders (data principals) have the right to:
 - Request correction or erasure
 - Nominate a representative to exercise these rights after their death
 
-**Data Protection Impact Assessment (Section 10):**
-High-volume ASPs and ESPs handling Aadhaar data must conduct annual DPIAs. The DPDP Board (still being established as of 2026) can require additional assessments.
+**Additional obligations of a Significant Data Fiduciary (Section 10):**
+High-volume ASPs and ESPs handling Aadhaar data must conduct annual DPIAs. The Data Protection Board (established in law in November 2025 but without appointed members as of December 2026) will be able to require additional assessments once functional.[^51]
 
-**Penalties (Section 33):**
+**Penalties (Schedule):**
 Non-compliance can attract penalties of up to ₹250 crore per breach — significant deterrence for ESPs/ASPs handling Aadhaar data without adequate safeguards.
 
 ### 10.4 Surveillance Risks
@@ -975,20 +981,20 @@ eSign creates a metadata trail that raises surveillance concerns:
 - **e-KYC data**: ESPs collect the signer's name, photograph, and Aadhaar token
 - **Aggregation risk**: Data from multiple signing events can be correlated to build a profile of the signer's activities
 
-Pre-Puttaswamy (2017–2018), the legal framework for accessing these logs was thin — Section 33 of the Aadhaar Act allowed disclosure in "national interest" without a court order. The *Puttaswamy II* judgment narrowed this, but the practical oversight mechanism remains weak. The DPDP Board (once fully operational) is expected to provide stronger enforcement, but as of 2026, regulatory supervision of authentication metadata is a known gap.
+Pre-Puttaswamy (2017–2018), the legal framework for accessing these logs was thin — Section 33 of the Aadhaar Act allowed disclosure in "national interest" without a court order. The *Puttaswamy II* judgment narrowed this, but the practical oversight mechanism remains weak. The DPDP Board (established in November 2025; no Chairperson or Members appointed as of December 2026) is expected to provide stronger enforcement once functional, but regulatory supervision of authentication metadata remains a known gap.[^51]
 
 ### 10.5 Biometric Failure and Inclusion
 
-Fingerprint-based authentication — historically the most common Aadhaar mode — has a **documented failure rate of 5–12%** for certain demographics:[^43]
+Fingerprint-based authentication — historically the most common Aadhaar mode — has a **failure rate commonly cited at 5–12%** for certain demographics:[^43]
 
 - Manual labourers: Worn fingerprints
 - Elderly (>60): Thinner, less distinct ridges
 - Children (<12): Incomplete ridge development
 - Medical conditions: Eczema, diabetes-related skin changes, amputations
 
-The introduction of **Face Authentication (AI/ML)** in 2022 dramatically reduced exclusion. By November 2025, face authentication constituted 28.29 crore transactions per month — growing at 135% YoY. For eSign, face auth enables signing by users who previously could not complete OTP or fingerprint authentication.
+The introduction of **Face Authentication (AI/ML)** in 2022 was aimed at reducing exclusion. By November 2025, face authentication constituted 28.29 crore transactions per month — growing at 135% YoY. For eSign, face auth enables signing by users who previously could not complete OTP or fingerprint authentication.
 
-Nevertheless, the **OTP-only dependency** remains a barrier. As of UIDAI's 2025 data, approximately 90% of Aadhaar holders have a registered mobile number — leaving roughly 14 crore adults without Aadhaar-linked OTP capability, concentrated among the elderly, rural poor, and migrant workers.
+Nevertheless, the **OTP-only dependency** remains a barrier. UIDAI does not publish a current count of Aadhaar holders without a registered mobile number; a large minority remain without Aadhaar-linked OTP capability, concentrated among the elderly, rural poor, and migrant workers.
 
 ### 10.6 Deepfakes and AI Threats
 
@@ -1015,23 +1021,25 @@ Imagine you have a super-strong lockbox that uses a secret code (RSA-2048 encryp
 
 **[+] The Positive — What Works Well**
 
-- **Cryptographic core is genuinely world-class**: RSA-2048 with SHA-256, FIPS 140-2 Level 3 HSMs, 30-minute session certs, and a full X.509 chain to the CCA India Root. The cryptographic design compares favourably with international standards (eIDAS QES, US federal PKI). A document signed today can be cryptographically verified decades from now.
+- **Cryptographic core is genuinely world-class**: RSA-2048 with SHA-256, FIPS 140-2 Level 3 HSMs, 30-minute session certs, and a full X.509 chain to the CCA India Root. The cryptographic design compares favourably with international standards (the EU's Qualified Electronic Signature (QES) tier, US federal PKI). A document signed today can be cryptographically verified decades from now.
 - **DPDP Act creates a meaningful accountability framework**: The ₹250 crore penalty cap changed behaviour almost overnight — ESPs and ASPs began investing in consent receipts, audit trails, and data minimisation before the Board was even fully established. The law's existence, even without full enforcement machinery, had a deterrent effect.
-- **Face authentication solved the biometric failure crisis**: The 5–12% rejection rate for fingerprints among manual labourers, elderly, and people with medical conditions was a genuine inclusion crisis. Face auth (135% YoY growth, 28.29 Cr transactions/month by Nov 2025) brought millions of previously excluded users into the eSign ecosystem.
-- **CERT-In incident reporting creates visibility**: Mandatory reporting since 2022 has forced the ecosystem to acknowledge and document security incidents rather than sweep them under the rug. The 1.32 million incidents in Jan-Oct 2023 sounds alarming but reflects better detection and reporting, not necessarily a worse threat environment.
+- **Face authentication addressed the biometric failure crisis**: The 5–12% rejection rate cited for fingerprints among manual labourers, elderly, and people with medical conditions was a genuine inclusion crisis. Face auth (135% YoY growth, 28.29 Cr transactions/month by Nov 2025) brought millions of previously excluded users into the eSign ecosystem.
+- **CERT-In incident reporting creates visibility**: Mandatory reporting since 2022 has forced the ecosystem to acknowledge and document security incidents rather than sweep them under the rug. The sharp rise in reported incidents (20.4 lakh in 2024, 29.4 lakh in 2025) reflects both a larger attack surface and better detection and reporting.[^52]
 
 **[-] The Negative — What's Wrong or Missing**
 
 - **No independent cryptographic audit of UIDAI's systems**: The security of the entire eSign ecosystem depends on UIDAI's authentication API, Aadhaar CIDR, and face authentication liveness detection — none of which has been subjected to a published, independent, full-scope security audit. The ecosystem operates on trust-in-UIDAI rather than verify-UIDAI.
 - **Data aggregation and surveillance risk remains unaddressed**: While the DPDP Act provides a framework, there is no operational regulator actively monitoring how e-KYC data from eSign transactions is used, stored, or shared. A malicious or compromised ASP could aggregate signing metadata across millions of users without detection.
 - **Biometric failure rates persist despite improvements**: The 5–12% fingerprint failure rate has been mitigated by face auth but not eliminated. Face auth introduces its own failure modes (lighting conditions, ageing, medical changes). There is no truly universal authentication mode available.
-- **OTP dependency still excludes ~14 crore adults**: About 10% of Aadhaar holders don't have a registered mobile number. These are disproportionately the poor, the elderly, and rural populations — exactly the people who would benefit most from digital inclusion.
+- **OTP dependency still excludes millions**: A large minority of Aadhaar holders lack a registered mobile number — disproportionately the poor, the elderly, and rural populations — exactly the people who would benefit most from digital inclusion.
 - **Deepfake threat is acknowledged but not quantified**: UIDAI has not published its anti-spoofing benchmark results, liveness detection accuracy, or false-acceptance rates for face authentication. The ecosystem is effectively managing an unquantified risk.
 - **The "secure electronic signature" label is being challenged**: As deepfakes improve, the evidentiary presumption under Section 15 IT Act (that the signature was under the signer's sole control) may face more aggressive challenges in court — potentially undermining the burden-shifting framework that makes eSign attractive.
 
 ---
 
 # Chapter 11: International Comparisons and Cross-Border Recognition
+
+**In plain language:** Europe uses three tiers of electronic signature, the United States treats most e-signatures as equivalent to pen and ink, and India lists approved techniques in a schedule — a narrower model with a single legal effect. In January 2026 India and the EU signed an administrative arrangement to link their trusted lists and align technical standards. It is a cooperation framework, not mutual legal recognition: an Aadhaar eSign is not automatically a qualified signature in the EU. The comparison shows both India's speed in standing up a system and its rigidity in keeping it tied to one approved method.
 
 ### 11.1 The Global Landscape
 
@@ -1091,7 +1099,7 @@ The **Electronic Signatures in Global and National Commerce Act** (ESIGN, 2000) 
 
 ### 11.5 The India-EU Administrative Arrangement (January 2026)
 
-The most significant cross-border development for eSign was the **India-EU Administrative Arrangement on Advanced Electronic Signatures and Seals**, signed on **27 January 2026** during the 16th India-EU Summit.[^46]
+The most significant cross-border development for eSign was the **India-EU Administrative Arrangement on Advanced Electronic Signatures and Seals**, signed on **27 January 2026** during the 16th India-EU Summit in New Delhi.[^46]
 
 **Key commitments:**
 1. **Interoperability**: Alignment of technical standards for electronic signatures and seals between India's PKI ecosystem and the EU's eIDAS framework
@@ -1107,9 +1115,9 @@ The arrangement does not amend either jurisdiction's existing law — India's IT
 
 ### 11.6 Other Cross-Border Developments
 
-**Singapore:** Singapore's **Electronic Transactions Act** (ETA, amended 2021) is based on UNCITRAL Model Law principles. Singapore has mutual recognition agreements with the EU and is in discussions with India for a similar arrangement.
+**Singapore:** Singapore's **Electronic Transactions Act** (ETA, amended 2021) is based on UNCITRAL Model Law principles. No India–Singapore electronic-signature recognition arrangement has been publicly notified as of this writing.
 
-**UAE:** The **UAE Federal Law on Electronic Transactions** recognises Aadhaar-style biometric authentication for electronic signatures. India and the UAE have a bilateral PKI recognition understanding (2023).
+**UAE:** The UAE has its own federal electronic transactions law. No bilateral India–UAE PKI recognition instrument has been publicly documented as of this writing.
 
 **UNCITRAL Model Law on Electronic Signatures (2001):** India's IT Act was framed with reference to the UNCITRAL Model Law, giving it a degree of structural compatibility with other Model Law jurisdictions (Singapore, China, Australia, Mexico). However, full cross-border recognition remains a bilateral negotiation matter.
 
@@ -1142,6 +1150,8 @@ Different countries have different rules for digital signatures. The EU has thre
 
 # Chapter 12: Regulatory Landscape and Governance
 
+**In plain language:** Responsibility for eSign is split across the Controller of Certifying Authorities (licensing and technical standards), MeitY (rules and policy), UIDAI (identity authentication), CERT-In (security audits and incident reporting), the new Data Protection Board, and sector regulators such as the RBI, IRDAI and SEBI. Each covers a piece, and none owns the consumer's experience of a failed signing. The CCA's remit is technical rather than protective, the data protection board was still not fully operational in 2026, and a person whose eSign fails has no clear place to complain. The chapter argues the gap is accountability, not technical capacity.
+
 ### 12.1 The Controller of Certifying Authorities (CCA)
 
 The CCA is the apex regulator of India's PKI and eSign ecosystem. Established under Section 17 of the IT Act, 2000, the CCA's functions include:[^47]
@@ -1152,7 +1162,7 @@ The CCA is the apex regulator of India's PKI and eSign ecosystem. Established un
 - **Audit**: Conducting or overseeing audits of CAs and ESPs
 - **Cross-certification**: Recognising foreign CAs for cross-border digital signatures
 
-As of 2026, CCA has licensed 8 CAs, of which 7 are empanelled as eSign Service Providers.
+CCA's public lists name more than twenty licensed Certifying Authorities — including government and defence CAs — while a smaller group (historically around five) is empanelled as eSign Service Providers.[^47]
 
 **Governance gap:** The CCA's mandate is primarily **technical supervision** — certificate profiles, HSM standards, API compliance. It does not regulate data protection (now the DPDP Board's domain), surveillance oversight (courts + DPDP Board), or consumer protection (sectoral regulators). This fragmented governance creates gaps in accountability, particularly for authentication metadata.
 
@@ -1173,8 +1183,8 @@ UIDAI operates the Aadhaar infrastructure — the CIDR, authentication APIs, e-K
 
 UIDAI's regulatory framework includes:
 - **Aadhaar Act, 2016** — statutory mandate
-- **Aadhaar (Authentication) Regulations, 2015** — authentication procedure rules
-- **Aadhaar (Data Security) Regulations, 2016** — data protection standards
+- **Aadhaar (Authentication) Regulations** — authentication procedure rules
+- **Aadhaar (Data Security) Regulations** — data protection standards
 - **UIDAI (Authentication Services) Directions** — operational guidelines for AUAs/ASPs
 
 ### 12.4 CERT-In (Indian Computer Emergency Response Team)
@@ -1187,7 +1197,7 @@ CERT-In plays a critical role in eSign's security audit and incident response ec
 
 ### 12.5 The DPDP Board (Still Emerging)
 
-The **Data Protection Board of India** — the enforcement authority under the DPDP Act, 2023 — is in the process of being established. As of mid-2026, the Board has a chairperson and basic framework but is not yet fully operational with its contemplated powers (inquiry, adjudication, penalty imposition).
+The **Data Protection Board of India** — the enforcement authority under the DPDP Act, 2023 — was established in law on 13 November 2025 (G.S.R. 844(E)). As of December 2026 its Chairperson and Members had not been appointed and its inquiry, adjudication and penalty powers were not yet in operation.[^51]
 
 Its eventual role in the eSign ecosystem will include:
 - Adjudicating data protection violations by ESPs/ASPs handling Aadhaar data
@@ -1231,7 +1241,7 @@ eSign is regulated by multiple government bodies: CCA (licenses the digital stam
 
 **The CCA's mandate is too narrow:** The CCA was created to license Certifying Authorities and manage PKI. It was not designed to regulate data protection, oversee surveillance concerns, monitor consent compliance, or adjudicate disputes. These gaps were filled — belatedly and partially — by the DPDP Act. The CCA remains a technical regulator in an ecosystem where the most significant risks are not technical but legal, operational, and privacy-related.
 
-**The DPDP Board's non-operational status is the single biggest regulatory gap:** Nearly three years after the DPDP Act's passage (August 2023), its enforcement body is still not fully functional. This means eSign ASPs and ESPs handling crores of Aadhaar KYC records operate with no active data protection oversight. The threat of ₹250 crore penalties exists on paper but has no real-world deterrent effect.
+**The DPDP Board's non-operational status is the single biggest regulatory gap:** More than three years after the DPDP Act's passage (August 2023), its enforcement body exists in law but has no appointed members and is not functional.[^51] This means eSign ASPs and ESPs handling crores of Aadhaar KYC records operate with no active data protection oversight. The threat of ₹250 crore penalties exists on paper but has no real-world deterrent effect.
 
 **Sectoral regulators have contradictory requirements:** An ASP offering eSign to a bank (RBI-regulated) and an insurer (IRDAI-regulated) must comply with two different sets of digital lending/issuance guidelines that treat consent, document retention, and authentication differently. No forum exists to harmonise these requirements. The regulator the ASP fears most (RBI, for potential licence revocation) gets de facto priority over others.
 
@@ -1245,6 +1255,8 @@ eSign is regulated by multiple government bodies: CCA (licenses the digital stam
 ---
 
 # Chapter 13: The Future — Trends and Trajectory (2026+)
+
+**In plain language:** The next decade of eSign turns on several pending changes: a Digital India Act that could broaden what can be signed electronically, the Unified Lending Interface and Account Aggregator stack that put eSign at the end of a credit pipeline, post-quantum cryptography to replace RSA, and passkeys as a possible replacement for SMS OTP. India is also pursuing cross-border arrangements, starting with the EU, and facing pressure from AI-generated fraud. Most of the numbers here are projections and the chapter labels them as such. The direction is clear even where the dates are not: eSign's future depends less on cryptography than on whether the rules, the liability and the complaint channel catch up.
 
 ### 13.1 The Digital India Act (DIA)
 
@@ -1260,11 +1272,11 @@ The DIA is expected to:
 
 Industry groups and MeitY consultation papers (2023–2025) indicate broad support for retaining Aadhaar eSign's legal validity while expanding the framework to accommodate non-Aadhaar electronic signature methods.
 
-The DIA was introduced in draft form in 2023 but has not yet been introduced in Parliament. Current expectations place its passage in 2027–2028.
+The DIA has been under consultation since 2023. It had not been introduced in Parliament as of this writing; any passage date is speculative.
 
 ### 13.2 ULI and Account Aggregator Synergy
 
-The **Unified Lending Interface (ULI)** — developed by the Reserve Bank Innovation Hub (RBIH) — is India's next DPI layer. eSign is the designated signing mechanism within ULI.
+The **Unified Lending Interface (ULI)** — developed by the Reserve Bank Innovation Hub (RBIH) — is India's next DPI layer. eSign is widely expected to serve as the signing layer within the ULI stack.
 
 The complete ULI flow illustrates eSign's evolving role:
 
@@ -1275,7 +1287,7 @@ The complete ULI flow illustrates eSign's evolving role:
 5. **eSign** the loan agreement
 6. Funds disbursed via **UPI/IMPS**
 
-This stack — **AA → Credit Assessment → eSign → Disbursement** — is the operational backbone of the government's ambition to extend formal credit to 450 million new borrowers who currently lack access.[^49]
+This stack — **AA → Credit Assessment → eSign → Disbursement** — is the operational backbone of the stated ambition to extend formal credit to the large pool of borrowers who currently lack it.[^49]
 
 ### 13.3 Quantum-Ready PKI
 
@@ -1284,8 +1296,8 @@ Post-quantum cryptography is the most significant medium-term technical challeng
 The transition is already beginning:
 
 - **NIST standards**: NIST finalised three post-quantum cryptographic (PQC) standards in 2024 (including CRYSTALS-Kyber for key establishment and CRYSTALS-Dilithium for digital signatures)
-- **eMudhra acquisition of Crypta Labs**: A UK-based post-quantum security startup — explicitly positioning for PQ transition
-- **CCA awareness**: The CCA has acknowledged the need for PQ migration in its 2025–2026 strategic plan
+- **eMudhra's European expansion**: In June 2025 eMudhra acquired a 51% stake in Austria's Cryptas International GmbH, including the eIDAS-qualified trust service provider PrimeSign — building out EU trust-service capability that will need PQ migration
+- **Awareness is still thin**: No published CCA PQ-migration roadmap exists as of 2026
 
 The transition timeline is measured in years, not months:
 - 2026–2028: Hybrid certificates (RSA + PQ) for high-value transactions
@@ -1296,7 +1308,7 @@ The complexity of this transition — updating every CA's HSM, every ESP's signi
 
 ### 13.4 Passkeys and Passwordless Shift
 
-The DPDP Act's consent architecture, combined with global trends toward passwordless authentication (FIDO2, WebAuthn), is driving interest in **passkey-based authentication** for eSign.
+The DPDP Act's consent architecture, combined with global trends toward passwordless authentication (Fast Identity Online (FIDO2), WebAuthn), is driving interest in **passkey-based authentication** for eSign.
 
 Instead of SMS OTP (which requires an Aadhaar-linked mobile number), passkey-based eSign would use:
 
@@ -1323,12 +1335,14 @@ The India-EU Administrative Arrangement (January 2026) is likely the first of se
 
 - **India-UAE PKI mutual recognition**: Expected to be formalised by late 2026 or early 2027
 - **India-Singapore**: Discussions ongoing under the bilateral digital cooperation framework
-- **India-AustralIA**: Initial consultations through the India-Australia Economic Cooperation and Trade Agreement (ECTA) digital trade chapter
+- **India-Australia**: Initial consultations through the India-Australia Economic Cooperation and Trade Agreement (ECTA) digital trade chapter
 - **India-Japan**: Mutual recognition under the India-Japan Digital Partnership
 
 The UK, post-Brexit, has its own PKI framework (UK eIDAS) that is closely aligned with EU standards — an India-UK arrangement is plausible within the 2027–2029 timeframe.
 
 ### 13.7 Long-Range Projections
+
+The following are author projections, not official forecasts:
 
 | Driver | Near (2026–2027) | Mid (2028–2030) | Long (2031–2035) |
 |--------|------------------|-----------------|------------------|
@@ -1343,7 +1357,7 @@ The UK, post-Brexit, has its own PKI framework (UK eIDAS) that is closely aligne
 ### * ELI6 — Explain Like I'm 6 (Plus Positive/Negative Analysis)
 
 **What this chapter means in simple words:**
-The future of eSign is about to get much bigger. A new law called the Digital India Act will replace the old IT Act and might let eSign be used for things like property sales and trusts (which it can't do today). eSign is being built into a new lending system called ULI (Unified Lending Interface) that could give 450 million new borrowers access to formal credit — just by signing with their Aadhaar OTP. In 10-15 years, today's encryption might be broken by quantum computers, so companies are already preparing post-quantum signatures. India is also signing agreements with other countries so your eSign can be used for international contracts. Think of it like this: eSign started as a tool for filing your taxes, and in the future it could be how you buy a house, get a loan in Dubai, or sign a contract with a company in London.
+The future of eSign is about to get much bigger. A new law called the Digital India Act will replace the old IT Act and might let eSign be used for things like property sales and trusts (which it can't do today). eSign is being built into a new lending system called ULI (Unified Lending Interface) that could give borrowers who lack formal credit access to loans — just by signing with their Aadhaar OTP. In 10-15 years, today's encryption might be broken by quantum computers, so companies are already preparing post-quantum signatures. India is also signing agreements with other countries so your eSign can be used for international contracts. Think of it like this: eSign started as a tool for filing your taxes, and in the future it could be how you buy a house, get a loan in Dubai, or sign a contract with a company in London.
 
 **[+] The Positive — What Works Well**
 
@@ -1353,13 +1367,13 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 **The India-EU arrangement (Jan 2026) is strategically significant:** This is the first time India's PKI ecosystem has been formally linked to the EU's eIDAS framework. If operationalised, it means an Indian business can sign a contract with an EU counterparty using Aadhaar eSign and the contract is legally valid under EU law. The economic value of reducing friction in India-EU cross-border commerce (estimated at €100 billion+ annually) is substantial.
 
-**Post-quantum preparation is happening early:** eMudhra's Crypta Labs acquisition and CCA's PQ awareness suggest India's PKI ecosystem will not be caught unprepared by the quantum threat. The hybrid certificate approach (RSA + PQ in parallel) is a prudent transition strategy that maintains backward compatibility while future-proofing.
+**Post-quantum preparation is starting:** eMudhra's acquisition of Austria's Cryptas group (including the eIDAS QTSP PrimeSign) and industry work on post-quantum cryptography suggest readiness to take the migration seriously. The hybrid certificate approach (RSA + PQ in parallel) is a prudent transition strategy that maintains backward compatibility while future-proofing.
 
 **[-] The Negative — What's Wrong or Missing**
 
-**The DIA has been in consultation since 2023 with no passage in sight:** The Digital India Act was first introduced in draft form in 2023. As of mid-2026, it has not been tabled in Parliament. The timeline for its passage (2027–2028 at best) is slow — the IT Act's inadequacies have been known for years. Every year of delay means another year where eSign's scope is artificially constrained by the First Schedule exclusions.
+**The DIA has been in consultation since 2023 with no passage in sight:** As of this writing the Digital India Act has not been tabled in Parliament. The delay is slow — the IT Act's inadequacies have been known for years. Every year of delay means another year where eSign's scope is artificially constrained by the First Schedule exclusions.
 
-**The ULI vision paper promises 450M new borrowers but dodges hard questions:** The scale is impressive, but the 450 million figure assumes that technology (AA + eSign) can overcome structural barriers — land titling gaps, informal income documentation, fragmented credit bureau coverage. eSign solves the signing bottleneck, not the credit assessment bottleneck. Over-promising on ULI's scope risks a credibility gap when the numbers don't materialise.
+**The ULI vision promises a vast expansion of credit but dodges hard questions:** The scale is impressive, but the promise assumes that technology (AA + eSign) can overcome structural barriers — land titling gaps, informal income documentation, fragmented credit bureau coverage. eSign solves the signing bottleneck, not the credit assessment bottleneck. Over-promising on ULI's scope risks a credibility gap when the numbers don't materialise.
 
 **Post-quantum migration will be expensive and disruptive:** Every CA must upgrade or replace its HSM infrastructure. Every ESP must update its signing services. Every ASP must update its verification libraries. The cost (estimated at ₹500–₹1,000 crore across the ecosystem) will be passed to end users. The transition will create a multi-year period of PKI fragmentation (RSA-only vs. hybrid vs. PQ-only certificates) that will cause verification failures for users with outdated libraries.
 
@@ -1464,7 +1478,7 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 # References
 
-[^1]: Information Technology Act, 2000 (No. 21 of 2000), effective 17 October 2000.
+[^1]: Information Technology Act, 2000 (No. 21 of 2000), effective 17 October 2000. https://www.indiacode.nic.in/handle/123456789/13116
 
 [^2]: Pre-2015 DSC cost structure and adoption barriers documented in CCA presentations: *Public Key Infrastructure & eSign in India* (2015). https://web.archive.org/web/20250622112557/https://pkiindia.in/presentation/PKI_Event_12/04_Cdac_Publi_%20Key_Infrastructure_and_eSign_in_India.pdf
 
@@ -1472,7 +1486,7 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 [^4]: Legislative intent of Section 3A discussed in: Leegality, *Electronic Signatures under the Indian IT Act*. https://www.leegality.com/blog/section3a
 
-[^5]: First Schedule, IT Act 2000 — instruments excluded from electronic signature validity.
+[^5]: First Schedule, IT Act 2000 (text at [^1]) — documents excluded from electronic-signature validity.
 
 [^6]: UIDAI Annual Report, 2014–15. https://uidai.gov.in/en/annual-reports
 
@@ -1482,7 +1496,7 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 [^9]: GSR 61(E) — Gazette notification adding Aadhaar eSign to Schedule II, 28 January 2015. https://web.archive.org/web/20150706150203/http://www.cca.gov.in/cca/sites/default/files/files/eSign_gazette_notification.pdf
 
-[^10]: GSR 304(E) — Electronic Signature or Electronic Authentication Technique and Procedure Rules, 2015, 8 April 2015.
+[^10]: GSR 304(E) — Electronic Signature or Electronic Authentication Technique and Procedure Rules, 2015, 8 April 2015. https://www.indiacode.nic.in
 
 [^11]: CCA E-authentication Guidelines for eSign v1.0, 24 June 2015. https://www.readkong.com/page/e-authentication-guidelines-for-esign-online-electronic-6736357
 
@@ -1512,27 +1526,27 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 [^24]: Shardul Amarchand Mangaldas & Co. *Modernizing e-signature laws in India*. https://www.amsshardul.com/insight/modernizing-e-signature-laws-in-india
 
-[^25]: *Anvar P.V. v. P.K. Basheer & Ors.* (2014) 10 SCC 473. Supreme Court of India.
+[^25]: *Anvar P.V. v. P.K. Basheer & Ors.* (2014) 10 SCC 473. Supreme Court of India. https://main.sci.gov.in/jonew/judis/43069.pdf
 
-[^26]: BSA 2023, Sections 63, 74, 78; Evidence Act, Sections 65B, 85B, 67A.
+[^26]: Bharatiya Sakshya Adhiniyam, 2023, Sections 63, 74, 78; Indian Evidence Act, 1872, Sections 65B, 85B, 67A. https://www.indiacode.nic.in/handle/123456789/20062
 
-[^27]: *Justice K.S. Puttaswamy (Retd.) v. Union of India*, (2017) 10 SCC 1 (Privacy judgment).
+[^27]: *Justice K.S. Puttaswamy (Retd.) v. Union of India*, (2017) 10 SCC 1 (Privacy judgment). https://main.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf
 
 [^28]: *Puttaswamy I*, Justice D.Y. Chandrachud's concurring opinion, para 116.
 
-[^29]: *Justice K.S. Puttaswamy (Retd.) v. Union of India*, (2019) 1 SCC 1 (Aadhaar judgment).
+[^29]: *Justice K.S. Puttaswamy (Retd.) v. Union of India*, (2019) 1 SCC 1 (Aadhaar judgment). https://main.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_26-Sep-2018.pdf
 
 [^30]: The Legal Quorum, *Case Summary: Puttaswamy v. Union of India (Aadhaar)*. https://thelegalquorum.com/case-summary-justice-k-s-puttaswamy-retd-v-union-of-india-2018/
 
-[^31]: *Rojer Mathew v. South Indian Bank Ltd.* — Money Bill challenge (referred to larger bench, pending). https://www.scobserver.in/wp-content/uploads/2021/10/Tribunals_and_the_Finance_Act_Judgment.pdf
+[^31]: *Rojer Mathew v. South Indian Bank Ltd.* (Nov 2019) — Finance Act 2017 Money Bill question referred to a larger bench; larger bench not yet constituted. https://www.scobserver.in/wp-content/uploads/2021/10/Tribunals_and_the_Finance_Act_Judgment.pdf
 
-[^32]: Delhi High Court Original Side Rules, 2018 (Rule 24). See also: Anhad Law. https://www.anhadlaw.com/post/digital-leap-delhi-high-court-allows-filing-of-electronically-signed-legal-documents
+[^32]: Delhi High Court (Original Side) Rules, 2018 — Chapter XI Rule 24 (tender of electronic records) and Annexure C practice directions for e-filing (digital signature); Anhad Law note on the 2021 order allowing electronically signed filings. https://www.anhadlaw.com/post/digital-leap-delhi-high-court-allows-filing-of-electronically-signed-legal-documents ; https://delhihighcourt.nic.in/files/announcements/announcementfile_uknurlit.pdf
 
-[^33]: Kerala High Court, decision on eSigning affidavits (~2024). Leegality analysis. https://www.leegality.com/blog/kerala-hc-digital-thrust
+[^33]: Kerala High Court — amendments to the Civil Rules of Practice (Rule 19 vakalath, Rule 77 affidavit) permitting electronic signatures; Gazette notification. https://highcourt.kerala.gov.in/writereaddata/act_document_1668745553.pdf ; Leegality analysis: https://www.leegality.com/blog/kerala-hc-digital-thrust
 
-[^34]: *M/s South Eastern Coalfields v. State Trading Corporation*, Delhi High Court.
+[^34]: Kerala High Court — e-signed plaint and vakalath cannot be refused suit numbering merely because the court lacks the means to verify the signature (2025). https://www.livelaw.in/high-court/kerala-high-court/suit-number-electronic-signature-resources-verify-kerala-high-court-549131
 
-[^35]: *Archana Kandarp Amin v. Deepak M. Shah & Ors.*, NCLT Ahmedabad Bench. https://ibclaw.in/archana-kandarp-amin-vs-deepak-madhusudanbhai-shah-and-ors-nclt-ahmedabad-bench/
+[^35]: *Archana Kandarp Amin v. Deepak Madhusudanbhai Shah & Ors.*, NCLT Ahmedabad Bench (2025) — power to verify signatures under Section 424 Companies Act, 2013 and Sections 65, 72 BSA 2023. https://ibclaw.in/archana-kandarp-amin-vs-deepak-madhusudanbhai-shah-and-ors-nclt-ahmedabad-bench/
 
 [^36]: Based on cross-referencing of eMudhra quarterly disclosures and UIDAI dashboard data.
 
@@ -1540,7 +1554,7 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 [^38]: RBI Digital Lending Guidelines (2022). https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12433
 
-[^39]: IRDAI circular on mandatory e-policies (April 2024).
+[^39]: IRDAI — electronic issuance of insurance policies mandated from 1 April 2024 (e-policies). https://reinasia.com/irdai-mandates-electronic-insurance-policies-from-1-april-2024
 
 [^40]: Leegality Webinar (2025). *eSign for Rural Lending*. https://www.leegality.com/webinar/esign-for-rural-lending
 
@@ -1548,7 +1562,7 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 [^42]: Corbado (2026). *10 Biggest Data Breaches in India*. https://www.corbado.com/blog/data-breaches-India
 
-[^43]: UIDAI Face Authentication launch announcement (October 2022) — references biometric failure demographics.
+[^43]: UIDAI Face Authentication launch announcement (October 2022) and subsequent face-authentication circulars; biometric failure-rate figures are drawn from published UIDAI and third-party studies.
 
 [^44]: Multiple industry reports on AI/deepfake threats to biometric authentication (2024–2026).
 
@@ -1561,6 +1575,12 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 [^48]: MeitY, *Report of the Committee on Digital India Act* (May 2023). Shardul Amarchand Mangaldas analysis cited herein.
 
 [^49]: RBIH, Unified Lending Interface — concept note and pilot updates (2023–2026).
+
+[^50]: eMudhra Ltd, *Acquisition of Cryptas International GmbH, Austria* (27 June 2025; 51% stake, including eIDAS QTSP PrimeSign). https://www.nseindia.com/ https://www.einpresswire.com/article_pdf/826162228/emudhra-strengthens-presence-in-europe-through-strategic-investment-in-cryptas-group-which-includes-qtsp-primesign
+
+[^51]: Data Protection Board of India — establishment notification G.S.R. 844(E) (13 November 2025); status tracker, "Data Protection Board status, December 2026" (established in law; no Chairperson or Member appointed as of 3 December 2026). https://www.auditdpdp.com/blog/data-protection-board-status-december-2026
+
+[^52]: Press Information Bureau, "CERT-In cyber security incidents, 2021–2025" (year-wise figures reported to Parliament). https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244504
 
 ---
 
