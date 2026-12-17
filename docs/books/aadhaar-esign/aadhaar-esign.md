@@ -1,4 +1,4 @@
-# Aadhaar eSign: The Definitive Reference
+## Aadhaar eSign: The Definitive Reference
 
 ## From Inception to 2026 - Law, Technology, Markets, and Policy
 
@@ -7,7 +7,7 @@
 ---
 
 
-## Chapter 1: Genesis — The Legal and Policy Foundation (2000–2014)
+# Chapter 1: Genesis — The Legal and Policy Foundation (2000–2014)
 
 ### 1.1 The IT Act, 2000: A Crypto-Signature for a Digital Age
 
@@ -92,7 +92,7 @@ Imagine signing your name on a birthday card. If you could only sign in one spec
 
 ---
 
-## Chapter 2: The 2015 Moment — Gazette Notification and Operational Launch
+# Chapter 2: The 2015 Moment — Gazette Notification and Operational Launch
 
 ### 2.1 GSR 61(E): The Notification That Created a Market
 
@@ -165,7 +165,7 @@ On a specific day — 28 January 2015 — the government officially said: *"You 
 
 ---
 
-## Chapter 3: Technical Architecture — How eSign Actually Works
+# Chapter 3: Technical Architecture — How eSign Actually Works
 
 ### 3.1 The Stakeholder Model
 
@@ -314,7 +314,7 @@ When you sign a paper document, the ink on the paper is the proof that you signe
 
 ---
 
-## Chapter 4: The Ecosystem — Certifying Authorities and Service Providers
+# Chapter 4: The Ecosystem — Certifying Authorities and Service Providers
 
 ### 4.1 Market Structure
 
@@ -412,7 +412,7 @@ There are a few special companies that the government has licensed to make "digi
 
 ---
 
-## Chapter 5: Legal Framework and Evidentiary Status
+# Chapter 5: Legal Framework and Evidentiary Status
 
 ### 5.1 The Statutory Architecture
 
@@ -545,7 +545,7 @@ When you sign something with eSign, the law treats it as seriously as if you sig
 
 ---
 
-## Chapter 6: The Supreme Court and Aadhaar
+# Chapter 6: The Supreme Court and Aadhaar
 
 ### 6.1 Puttaswamy I (2017) — Privacy as a Fundamental Right
 
@@ -621,7 +621,7 @@ The Supreme Court made two huge decisions about Aadhaar that affect eSign. First
 
 ---
 
-## Chapter 7: Other Key Court Cases
+# Chapter 7: Other Key Court Cases
 
 ### 7.1 Anvar P.V. v. P.K. Basheer (2014) — Electronic Evidence Admissibility
 
@@ -709,7 +709,7 @@ Several courts across India have said that eSign documents are valid and can be 
 
 ---
 
-## Chapter 8: Transaction Data and Growth Trajectory
+# Chapter 8: Transaction Data and Growth Trajectory
 
 ### 8.1 The Data Challenge
 
@@ -797,7 +797,7 @@ eSign is growing very fast. The number of Aadhaar e-KYC transactions (which eSig
 
 ---
 
-## Chapter 9: Use Cases Across Sectors
+# Chapter 9: Use Cases Across Sectors
 
 ### 9.1 Banking and Financial Services
 
@@ -909,7 +909,7 @@ eSign is used everywhere: banks use it for loan agreements, insurance companies 
 
 ---
 
-## Chapter 10: Security, Privacy, and Data Protection
+# Chapter 10: Security, Privacy, and Data Protection
 
 ### 10.1 Cryptographic Security Assessment
 
@@ -1031,7 +1031,7 @@ Imagine you have a super-strong lockbox that uses a secret code (RSA-2048 encryp
 
 ---
 
-## Chapter 11: International Comparisons and Cross-Border Recognition
+# Chapter 11: International Comparisons and Cross-Border Recognition
 
 ### 11.1 The Global Landscape
 
@@ -1140,7 +1140,7 @@ Different countries have different rules for digital signatures. The EU has thre
 
 ---
 
-## Chapter 12: Regulatory Landscape and Governance
+# Chapter 12: Regulatory Landscape and Governance
 
 ### 12.1 The Controller of Certifying Authorities (CCA)
 
@@ -1244,7 +1244,7 @@ eSign is regulated by multiple government bodies: CCA (licenses the digital stam
 
 ---
 
-## Chapter 13: The Future — Trends and Trajectory (2026+)
+# Chapter 13: The Future — Trends and Trajectory (2026+)
 
 ### 13.1 The Digital India Act (DIA)
 
@@ -1371,7 +1371,7 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 ---
 ---
 
-## Appendices
+# Appendices
 
 ### Appendix A: Complete Timeline
 
@@ -1462,19 +1462,19 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 ---
 
-## References
+# References
 
 [^1]: Information Technology Act, 2000 (No. 21 of 2000), effective 17 October 2000.
 
-[^2]: Pre-2015 DSC cost structure and adoption barriers documented in CCA presentations: *Public Key Infrastructure & eSign in India* (2015). https://pkiindia.in/presentation/PKI_Event_12/04_Cdac_Publi_%20Key_Infrastructure_and_eSign_in_India.pdf
+[^2]: Pre-2015 DSC cost structure and adoption barriers documented in CCA presentations: *Public Key Infrastructure & eSign in India* (2015). https://web.archive.org/web/20250622112557/https://pkiindia.in/presentation/PKI_Event_12/04_Cdac_Publi_%20Key_Infrastructure_and_eSign_in_India.pdf
 
-[^3]: The Information Technology (Amendment) Act, 2008 (No. 10 of 2009), Section 3A. https://www.cca.gov.in/cca/sites/default/files/files/IT%20Amendment%20Act%202008.pdf
+[^3]: The Information Technology (Amendment) Act, 2008 (No. 10 of 2009), Section 3A. https://www.indiacode.nic.in/bitstream/123456789/15386/1/it_amendment_act2008.pdf
 
 [^4]: Legislative intent of Section 3A discussed in: Leegality, *Electronic Signatures under the Indian IT Act*. https://www.leegality.com/blog/section3a
 
 [^5]: First Schedule, IT Act 2000 — instruments excluded from electronic signature validity.
 
-[^6]: UIDAI Annual Report, 2014–15. https://uidai.gov.in/images/Annual%20Report%202014-15_English.pdf
+[^6]: UIDAI Annual Report, 2014–15. https://www.uidai.gov.in/en/media-resources/uidai-documents/annual-reports.html
 
 [^7]: C-DAC. *eSign Brochure 1.5* — Pre-2015 DSC limitations documented by CCA. https://cca.gov.in/sites/files/pdf/esign/esignbrochure1.5.pdf
 
@@ -1492,7 +1492,7 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 [^14]: CCA eSign API Specifications v3.2, September 2019. https://www.readkong.com/page/esign-api-specifications-version-3-2-05-sep-2019-2011751
 
-[^15]: Gorupa (2024). *I Built a Free Tool to Verify Aadhaar eSign PDFs*. https://dev.to/gorupa/i-built-a-free-tool-to-verify-aadhaar-esign-pdfs-heres-why-it-matters-2950
+[^15]: Gorupa (2024). *I Built a Free Tool to Verify Aadhaar eSign PDFs*. https://web.archive.org/web/20260704034103/https://dev.to/gorupa/i-built-a-free-tool-to-verify-aadhaar-esign-pdfs-heres-why-it-matters-2950
 
 [^16]: List of Licensed Certifying Authorities. https://www.digitalsignaturemart.com/list-of-licensed-ca.php
 
@@ -1504,7 +1504,7 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 [^20]: C-DAC eSign / e-Hastakshar product information. https://esign.cdac.in/
 
-[^21]: UIDAI Aadhaar Dashboard. https://www.uidai.gov.in/aadhaar_dashboard/auth_trend.php
+[^21]: UIDAI Aadhaar Dashboard. https://www.uidai.gov.in/en/aadhaar-dashboard
 
 [^22]: Peko (2026). *eSign in India 2026: Aadhaar Digital Signature Guide*. https://peko.one/in/blogs/company-formation/esign-in-india
 
@@ -1524,7 +1524,7 @@ The future of eSign is about to get much bigger. A new law called the Digital In
 
 [^30]: The Legal Quorum, *Case Summary: Puttaswamy v. Union of India (Aadhaar)*. https://thelegalquorum.com/case-summary-justice-k-s-puttaswamy-retd-v-union-of-india-2018/
 
-[^31]: *Rojer Mathew v. South Indian Bank Ltd.* — Money Bill challenge (referred to larger bench, pending). https://www.scobserver.in/cases/rojer-mathew-south-indian-bank-case/
+[^31]: *Rojer Mathew v. South Indian Bank Ltd.* — Money Bill challenge (referred to larger bench, pending). https://www.scobserver.in/wp-content/uploads/2021/10/Tribunals_and_the_Finance_Act_Judgment.pdf
 
 [^32]: Delhi High Court Original Side Rules, 2018 (Rule 24). See also: Anhad Law. https://www.anhadlaw.com/post/digital-leap-delhi-high-court-allows-filing-of-electronically-signed-legal-documents
 

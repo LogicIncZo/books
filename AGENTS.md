@@ -103,16 +103,20 @@ Every book MUST be built in ALL of these formats:
 | **Markdown** | Source (no conversion needed) | GitHub rendering, diffs, collaboration |
 | **HTML / Website** | pandoc or custom build | Deployed to GitHub Pages library |
 
-### 6. Versioning & Release
+### 6. Versioning, Release & Annual Refresh
 
-- **Draft status**: Each book metadata.yaml has `status: draft` or `status: published`
-- **Edition numbering**: `1.0` for first published, `1.1`, `2.0`, etc.
-- **Pull request to main**: Books merge to main only when they compile cleanly in all formats
-- **GitHub release**: Each edition gets a tagged release (e.g. `aadhaar-esign-v1.0`)
+Metadata fields that drive the release: `status` (`draft` | `published`), `editorial_status` (see §11), `edition`, `updated` (ISO date).
+
+- **When status flips**: `editorial_status` reaches `editorial-complete` after all four editorial gates (§11). The publish gate (§12) then sets `status: published`, creates the GitHub release tag, and the next `main` build shows the "Published" badge. A book is never `published` while any editorial gate is open.
+- **Edition numbering**: `1.0` for the first published edition (`edition: '1.0'` in metadata.yaml, default when absent). Minor change (errata, refresh of figures, a new chapter) → `1.1`; structural rewrite → `2.0`. While `status: draft`, `edition` stays at the in-progress number.
+- **Release tags**: `git tag <slug>-v<edition>` (e.g. `aadhaar-esign-v1.0`) with release notes listing the editorial gates and the edition. Tags are created only at the publish gate.
+- **Pull request to main**: Books merge to main only when they compile cleanly in all formats and `scripts/check-books.py` passes.
+- **Annual data refresh**: Data-heavy titles (statistics, adoption counts, campaign results) get a dated review every calendar year, recorded in `manuscript/fact-check-notes.md` or the book changelog. Small refresh = minor edition. If the year appears in `title`/`subtitle`, it must be updated in the same pass (CI warns on drafts, fails once editorial-complete/published).
+- **Quality gate**: `python3 scripts/check-books.py` (run by CI on every PR/push) enforces metadata fields, chapter-index parity, per-chapter structure, docs/books.json URLs, and dead links. Word floor (2,000/chapter) and stale-year checks are warnings on drafts and errors once a book is `editorial-complete`/`published`. After deploy, `check-books.py --live` checks every URL in the published `books.json`.
 
 ### 7. The Library Website (`docs/`)
 
-The GitHub Pages site at `https://ccagentorg.github.io/books/` is the public library:
+The GitHub Pages site at `https://library.cashlessconsumer.in/` is the public library (source of truth for URLs: `docs/CNAME`; scripts read `LIBRARY_BASE_URL` then CNAME):
 
 - **SEO requirements**:
   - Semantic HTML (h1-h6 hierarchy, proper `<title>` per page)
@@ -171,3 +175,90 @@ main                  # Latest published versions of all books
 - [ ] HTML version renders correctly
 - [ ] SEO meta tags present on library page
 - [ ] Status in metadata.yaml reflects correct draft state
+
+### 11. Editorial Pipeline
+
+Every book progresses through a sequence of editorial stages before it can be published. The current stage is tracked in `metadata.yaml` as `editorial_status`.
+
+| Status | Meaning |
+|--------|---------|
+| `pre-editorial` | Writing complete, no editorial work begun |
+| `fact-check` | Factual claims and citations being verified |
+| `reader-review` | Reader focus and plain-language review |
+| `copy-edit` | Style consistency, grammar, cross-chapter cleanup |
+| `blind-review` | External reader provides feedback |
+| `editorial-complete` | All editorial gates passed, ready to publish |
+| `published` | Published and released |
+
+#### 11.1 Fact-Check Gate
+
+Verify every claim in the book:
+
+- Every `[^n]` citation points to a real, accessible source that says what the text claims
+- Data points (amounts, dates, counts) cross-checked against the primary source — not a secondary source citing the primary
+- No claims attributed to sources that don't exist or say something else
+- Vendor/PR narratives are flagged as such; no uncritical reproduction
+- Opinion statements are clearly distinguishable from factual claims
+
+Each chapter gets a fact-check annotation file `manuscript/fact-check-chXX.md` listing:
+- Each factual claim and its verified source
+- Confidence: `confirmed` / `needs-source` / `contradicted` / `opinion`
+- Notes on any ambiguity
+
+**Only advance when every claim is `confirmed` or `opinion` and all `needs-source` and `contradicted` items are resolved.**
+
+#### 11.2 Reader-Focus Review
+
+Review the book from the reader's perspective:
+
+- `**In plain language:**` summary at the top of every chapter — is it genuinely 3–5 sentences with zero jargon?
+- ELI6 section — is it actually at a "six-year-old" level, not a disguised technical summary?
+- Every acronym defined on first use in the book (not just per-chapter)
+- No assumed knowledge gaps — a practitioner reader should not need to reach for Google
+- Multiple reading paths work: can a skimmer get value from summaries + ELI6? Can a studier get depth from the body?
+- Chapter structure serves the reader, not the author's convenience
+
+**Annotation:** `file manuscript/reader-review.md` listing each chapter with pass/fail per criterion. All fails must be fixed before advancing.
+
+#### 11.3 Copy-Editing Gate
+
+Line-level editorial pass:
+
+- Style guide compliance (repo AGENTS.md §9): named actors, no passive voice, no banned language ("seamlessly", "leverage", "revolutionary")
+- Indian numbering where appropriate with USD equivalent
+- Grammar and punctuation: consistent serial comma, Indian English spelling
+- Consistent heading hierarchy (H2 → H3 → H4, no jumps)
+- Cross-chapter consistency: same term used everywhere (e.g. "Aadhaar eSign" not "eSign" in one chapter and "Aadhaar Electronic Signature" in another)
+- `back-references.md` is complete with no duplicates
+- All `[TBD]`, `TODO`, and placeholder text replaced
+- URLs in references are live and accessible
+
+**No book advances past copy-edit with outstanding TODOs, placeholders, or style violations.**
+
+#### 11.4 Blind-Review Gate
+
+The book is given to at least one person who has NOT been involved in writing it and is NOT a subject-matter expert (or is a different type of expert — e.g. a privacy lawyer reviewing a tech chapter).
+
+The reviewer receives a compiled PDF plus these questions:
+1. What did you find confusing or unclear?
+2. What questions did you have that the book didn't answer?
+3. Were there sections you wanted to skip? Which and why?
+4. Did you trust the claims? What made you trust or doubt them?
+5. What's the one thing you'd change?
+
+The author responds to every point in writing. If the reviewer flags a substantive accuracy or clarity issue, it must be fixed before the book advances.
+
+**Blind review sign-off requires:** written feedback from the reviewer, written responses from the author, and explicit confirmation that all substantive issues are resolved.
+
+### 12. Publish Gate
+
+When a book's `editorial_status` reaches `editorial-complete`, a final publish gate runs:
+
+- [ ] All four editorial stages signed off
+- [ ] `editorial_status: editorial-complete` in metadata.yaml
+- [ ] Final build passes (all formats)
+- [ ] Library page (`docs/`) updated with download links
+- [ ] GitHub release tagged (e.g. `aadhaar-esign-v1.0`)
+- [ ] Status in metadata.yaml set to `published`
+
+After this gate, the book is published. If future editions are needed, increment the edition number and reset `editorial_status` to `copy-edit` (skip fact-check and reader-review unless structure changed).

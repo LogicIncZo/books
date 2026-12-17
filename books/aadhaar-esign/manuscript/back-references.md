@@ -2,15 +2,15 @@
 
 [^1]: Information Technology Act, 2000 (No. 21 of 2000), effective 17 October 2000.
 
-[^2]: Pre-2015 DSC cost structure and adoption barriers documented in CCA presentations: *Public Key Infrastructure & eSign in India* (2015). https://pkiindia.in/presentation/PKI_Event_12/04_Cdac_Publi_%20Key_Infrastructure_and_eSign_in_India.pdf
+[^2]: Pre-2015 DSC cost structure and adoption barriers documented in CCA presentations: *Public Key Infrastructure & eSign in India* (2015). https://web.archive.org/web/20250622112557/https://pkiindia.in/presentation/PKI_Event_12/04_Cdac_Publi_%20Key_Infrastructure_and_eSign_in_India.pdf
 
-[^3]: The Information Technology (Amendment) Act, 2008 (No. 10 of 2009), Section 3A. https://www.cca.gov.in/cca/sites/default/files/files/IT%20Amendment%20Act%202008.pdf
+[^3]: The Information Technology (Amendment) Act, 2008 (No. 10 of 2009), Section 3A. https://www.indiacode.nic.in/bitstream/123456789/15386/1/it_amendment_act2008.pdf
 
 [^4]: Legislative intent of Section 3A discussed in: Leegality, *Electronic Signatures under the Indian IT Act*. https://www.leegality.com/blog/section3a
 
 [^5]: First Schedule, IT Act 2000 — instruments excluded from electronic signature validity.
 
-[^6]: UIDAI Annual Report, 2014–15. https://uidai.gov.in/images/Annual%20Report%202014-15_English.pdf
+[^6]: UIDAI Annual Report, 2014–15. https://www.uidai.gov.in/en/media-resources/uidai-documents/annual-reports.html
 
 [^7]: C-DAC. *eSign Brochure 1.5* — Pre-2015 DSC limitations documented by CCA. https://cca.gov.in/sites/files/pdf/esign/esignbrochure1.5.pdf
 
@@ -28,7 +28,7 @@
 
 [^14]: CCA eSign API Specifications v3.2, September 2019. https://www.readkong.com/page/esign-api-specifications-version-3-2-05-sep-2019-2011751
 
-[^15]: Gorupa (2024). *I Built a Free Tool to Verify Aadhaar eSign PDFs*. https://dev.to/gorupa/i-built-a-free-tool-to-verify-aadhaar-esign-pdfs-heres-why-it-matters-2950
+[^15]: Gorupa (2024). *I Built a Free Tool to Verify Aadhaar eSign PDFs*. https://web.archive.org/web/20260704034103/https://dev.to/gorupa/i-built-a-free-tool-to-verify-aadhaar-esign-pdfs-heres-why-it-matters-2950
 
 [^16]: List of Licensed Certifying Authorities. https://www.digitalsignaturemart.com/list-of-licensed-ca.php
 
@@ -40,7 +40,7 @@
 
 [^20]: C-DAC eSign / e-Hastakshar product information. https://esign.cdac.in/
 
-[^21]: UIDAI Aadhaar Dashboard. https://www.uidai.gov.in/aadhaar_dashboard/auth_trend.php
+[^21]: UIDAI Aadhaar Dashboard. https://www.uidai.gov.in/en/aadhaar-dashboard
 
 [^22]: Peko (2026). *eSign in India 2026: Aadhaar Digital Signature Guide*. https://peko.one/in/blogs/company-formation/esign-in-india
 
@@ -60,7 +60,7 @@
 
 [^30]: The Legal Quorum, *Case Summary: Puttaswamy v. Union of India (Aadhaar)*. https://thelegalquorum.com/case-summary-justice-k-s-puttaswamy-retd-v-union-of-india-2018/
 
-[^31]: *Rojer Mathew v. South Indian Bank Ltd.* — Money Bill challenge (referred to larger bench, pending). https://www.scobserver.in/cases/rojer-mathew-south-indian-bank-case/
+[^31]: *Rojer Mathew v. South Indian Bank Ltd.* — Money Bill challenge (referred to larger bench, pending). https://www.scobserver.in/wp-content/uploads/2021/10/Tribunals_and_the_Finance_Act_Judgment.pdf
 
 [^32]: Delhi High Court Original Side Rules, 2018 (Rule 24). See also: Anhad Law. https://www.anhadlaw.com/post/digital-leap-delhi-high-court-allows-filing-of-electronically-signed-legal-documents
 

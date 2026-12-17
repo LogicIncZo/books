@@ -4,7 +4,7 @@
 
 Each book lives in `books/<slug>/` as a set of per-chapter markdown files. A CI pipeline builds PDF, EPUB, MOBI, and HTML on every push to `main` and publishes them to GitHub Pages.
 
-**Browse the library:** https://ccagentorg.github.io/books
+**Browse the library:** https://logicinczo.github.io/books
 
 ---
 

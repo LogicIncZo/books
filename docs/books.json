@@ -3,25 +3,71 @@
     "slug": "aadhaar-esign",
     "title": "Aadhaar eSign: The Definitive Reference",
     "subtitle": "From Inception to 2026 - Law, Technology, Markets, and Policy",
-    "description": "A comprehensive reference work covering India's Aadhaar eSign ecosystem",
+    "description": "A comprehensive reference work covering India's Aadhaar eSign ecosystem - law, technology, markets, and policy from inception through 2026.",
     "status": "draft",
-    "date": "",
+    "editorial_status": "pre-editorial",
+    "edition": "1.0",
+    "date": "2026-12-17",
+    "updated": "2026-12-17",
+    "word_count": 17605,
+    "chapter_count": 13,
+    "page_url": "https://library.cashlessconsumer.in/books/aadhaar-esign/",
     "formats": [
       {
         "label": "PDF",
-        "url": "https://ccagentorg.github.io/books/books/aadhaar-esign/aadhaar-esign.pdf"
+        "url": "https://library.cashlessconsumer.in/books/aadhaar-esign/aadhaar-esign.pdf"
       },
       {
         "label": "EPUB",
-        "url": "https://ccagentorg.github.io/books/books/aadhaar-esign/aadhaar-esign.epub"
+        "url": "https://library.cashlessconsumer.in/books/aadhaar-esign/aadhaar-esign.epub"
       },
       {
         "label": "MOBI",
-        "url": "https://ccagentorg.github.io/books/books/aadhaar-esign/aadhaar-esign.mobi"
+        "url": "https://library.cashlessconsumer.in/books/aadhaar-esign/aadhaar-esign.mobi"
+      },
+      {
+        "label": "Read Online",
+        "url": "https://library.cashlessconsumer.in/books/aadhaar-esign/"
       },
       {
         "label": "Markdown",
-        "url": "https://ccagentorg.github.io/books/books/aadhaar-esign/aadhaar-esign.md"
+        "url": "https://library.cashlessconsumer.in/books/aadhaar-esign/aadhaar-esign.md"
+      }
+    ]
+  },
+  {
+    "slug": "jan-parichay",
+    "title": "Jan Parichay: The Definitive Reference",
+    "subtitle": "India's Citizen Identity Layer and the Pensioner Life Certificate (2014-2026)",
+    "description": "A definitive reference on Jan Parichay (Meri Pehchaan), India's National Single Sign-On, and the Digital Life Certificate (Jeevan Pramaan) \u2014 architecture, adoption data, the state-wise survey, and consumer-protection analysis.",
+    "status": "draft",
+    "editorial_status": "pre-editorial",
+    "edition": "1.0",
+    "date": "2026-12-17",
+    "updated": "2026-12-17",
+    "word_count": 6419,
+    "chapter_count": 13,
+    "page_url": "https://library.cashlessconsumer.in/books/jan-parichay/",
+    "formats": [
+      {
+        "label": "PDF",
+        "url": "https://library.cashlessconsumer.in/books/jan-parichay/jan-parichay.pdf"
+      },
+      {
+        "label": "EPUB",
+        "url": "https://library.cashlessconsumer.in/books/jan-parichay/jan-parichay.epub"
+      },
+      {
+        "label": "MOBI",
+        "url": "https://library.cashlessconsumer.in/books/jan-parichay/jan-parichay.mobi"
+      },
+      {
+        "label": "Read Online",
+        "url": "https://library.cashlessconsumer.in/books/jan-parichay/"
+      },
+      {
+        "label": "Markdown",
+        "url": "https://library.cashlessconsumer.in/books/jan-parichay/jan-parichay.md"
       }
     ]
   }
