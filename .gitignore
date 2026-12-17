@@ -13,3 +13,4 @@ Thumbs.db
 *.out
 *.fls
 *.toc
+__pycache__/

@@ -9,7 +9,10 @@ for book in books/*/; do
 done
 echo ""
 echo "=== Generating library site ==="
+python3 scripts/enrich-books.py "$OUTPUT_DIR"
 mkdir -p docs/books docs/assets
+rm -rf docs/books/* 2>/dev/null || true
+cp -r "$OUTPUT_DIR"/* docs/books/ 2>/dev/null || truemkdir -p docs/books docs/assets
 cp -r "$OUTPUT_DIR"/* docs/books/ 2>/dev/null || true
 cp assets/* docs/assets/ 2>/dev/null || true
 python3 scripts/generate-library.py "$OUTPUT_DIR"

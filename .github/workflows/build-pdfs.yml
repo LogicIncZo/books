@@ -16,8 +16,23 @@ permissions:
   pull-requests: write
 
 jobs:
+  # ── Quality gate: structure, metadata, links (runs on PRs and pushes) ──
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-yaml python3-pil
+
+      - name: Check manuscripts, metadata, books.json and reference links
+        run: python3 scripts/check-books.py
+
   # ── PR preview: build books and attach PDFs to the PR ──
   preview:
+    needs: check
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
@@ -28,7 +43,7 @@ jobs:
       - name: Install pandoc + texlive + calibre
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq pandoc texlive-xetex texlive-fonts-extra texlive-latex-extra calibre
+          sudo apt-get install -y -qq pandoc texlive-xetex texlive-fonts-extra texlive-latex-extra calibre python3-yaml python3-pil
 
       - name: Install Eisvogel template
         run: |
@@ -81,6 +96,7 @@ jobs:
 
   # ── Deploy to GitHub Pages on merge to main ──
   deploy:
+    needs: check
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
@@ -89,7 +105,7 @@ jobs:
       - name: Install pandoc + texlive + calibre
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq pandoc texlive-xetex texlive-fonts-extra texlive-latex-extra calibre
+          sudo apt-get install -y -qq pandoc texlive-xetex texlive-fonts-extra texlive-latex-extra calibre python3-yaml python3-pil
 
       - name: Install Eisvogel template
         run: |
@@ -115,3 +131,8 @@ jobs:
           publish_dir: ./docs
           publish_branch: gh-pages
           force_orphan: true
+
+      - name: Verify published library URLs
+        run: |
+          sleep 20
+          python3 scripts/check-books.py --live
