@@ -173,7 +173,8 @@ def check_books_json(base):
             local = os.path.join("docs", rel)
             if u.endswith("/"):
                 local = os.path.join(local, "index.html")
-            if not os.path.isfile(local):
+            if not os.path.isfile(local) and not local.endswith(".pdf"):
+                # PDFs are gitignored and built only in CI (see .gitignore); --live verifies them after deploy.
                 error(f"books.json: {slug} {fmt.get('label')} URL has no built file: {u}")
     # base URL embedded in generated pages
     idx = os.path.join("docs", "index.html")

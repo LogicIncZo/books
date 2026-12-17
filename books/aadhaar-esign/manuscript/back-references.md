@@ -10,7 +10,7 @@
 
 [^5]: First Schedule, IT Act 2000 — instruments excluded from electronic signature validity.
 
-[^6]: UIDAI Annual Report, 2014–15. https://www.uidai.gov.in/en/media-resources/uidai-documents/annual-reports.html
+[^6]: UIDAI Annual Report, 2014–15. https://uidai.gov.in/en/annual-reports
 
 [^7]: C-DAC. *eSign Brochure 1.5* — Pre-2015 DSC limitations documented by CCA. https://cca.gov.in/sites/files/pdf/esign/esignbrochure1.5.pdf
 
