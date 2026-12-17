@@ -1,6 +1,6 @@
 # References
 
-[^1]: Information Technology Act, 2000 (No. 21 of 2000), effective 17 October 2000.
+[^1]: Information Technology Act, 2000 (No. 21 of 2000), effective 17 October 2000. https://www.indiacode.nic.in/handle/123456789/13116
 
 [^2]: Pre-2015 DSC cost structure and adoption barriers documented in CCA presentations: *Public Key Infrastructure & eSign in India* (2015). https://web.archive.org/web/20250622112557/https://pkiindia.in/presentation/PKI_Event_12/04_Cdac_Publi_%20Key_Infrastructure_and_eSign_in_India.pdf
 
@@ -8,7 +8,7 @@
 
 [^4]: Legislative intent of Section 3A discussed in: Leegality, *Electronic Signatures under the Indian IT Act*. https://www.leegality.com/blog/section3a
 
-[^5]: First Schedule, IT Act 2000 — instruments excluded from electronic signature validity.
+[^5]: First Schedule, IT Act 2000 (text at [^1]) — documents excluded from electronic-signature validity.
 
 [^6]: UIDAI Annual Report, 2014–15. https://uidai.gov.in/en/annual-reports
 
@@ -18,7 +18,7 @@
 
 [^9]: GSR 61(E) — Gazette notification adding Aadhaar eSign to Schedule II, 28 January 2015. https://web.archive.org/web/20150706150203/http://www.cca.gov.in/cca/sites/default/files/files/eSign_gazette_notification.pdf
 
-[^10]: GSR 304(E) — Electronic Signature or Electronic Authentication Technique and Procedure Rules, 2015, 8 April 2015.
+[^10]: GSR 304(E) — Electronic Signature or Electronic Authentication Technique and Procedure Rules, 2015, 8 April 2015. https://www.indiacode.nic.in
 
 [^11]: CCA E-authentication Guidelines for eSign v1.0, 24 June 2015. https://www.readkong.com/page/e-authentication-guidelines-for-esign-online-electronic-6736357
 
@@ -48,27 +48,27 @@
 
 [^24]: Shardul Amarchand Mangaldas & Co. *Modernizing e-signature laws in India*. https://www.amsshardul.com/insight/modernizing-e-signature-laws-in-india
 
-[^25]: *Anvar P.V. v. P.K. Basheer & Ors.* (2014) 10 SCC 473. Supreme Court of India.
+[^25]: *Anvar P.V. v. P.K. Basheer & Ors.* (2014) 10 SCC 473. Supreme Court of India. https://main.sci.gov.in/jonew/judis/43069.pdf
 
-[^26]: BSA 2023, Sections 63, 74, 78; Evidence Act, Sections 65B, 85B, 67A.
+[^26]: Bharatiya Sakshya Adhiniyam, 2023, Sections 63, 74, 78; Indian Evidence Act, 1872, Sections 65B, 85B, 67A. https://www.indiacode.nic.in/handle/123456789/20062
 
-[^27]: *Justice K.S. Puttaswamy (Retd.) v. Union of India*, (2017) 10 SCC 1 (Privacy judgment).
+[^27]: *Justice K.S. Puttaswamy (Retd.) v. Union of India*, (2017) 10 SCC 1 (Privacy judgment). https://main.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf
 
 [^28]: *Puttaswamy I*, Justice D.Y. Chandrachud's concurring opinion, para 116.
 
-[^29]: *Justice K.S. Puttaswamy (Retd.) v. Union of India*, (2019) 1 SCC 1 (Aadhaar judgment).
+[^29]: *Justice K.S. Puttaswamy (Retd.) v. Union of India*, (2019) 1 SCC 1 (Aadhaar judgment). https://main.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_26-Sep-2018.pdf
 
 [^30]: The Legal Quorum, *Case Summary: Puttaswamy v. Union of India (Aadhaar)*. https://thelegalquorum.com/case-summary-justice-k-s-puttaswamy-retd-v-union-of-india-2018/
 
-[^31]: *Rojer Mathew v. South Indian Bank Ltd.* — Money Bill challenge (referred to larger bench, pending). https://www.scobserver.in/wp-content/uploads/2021/10/Tribunals_and_the_Finance_Act_Judgment.pdf
+[^31]: *Rojer Mathew v. South Indian Bank Ltd.* (Nov 2019) — Finance Act 2017 Money Bill question referred to a larger bench; larger bench not yet constituted. https://www.scobserver.in/wp-content/uploads/2021/10/Tribunals_and_the_Finance_Act_Judgment.pdf
 
-[^32]: Delhi High Court Original Side Rules, 2018 (Rule 24). See also: Anhad Law. https://www.anhadlaw.com/post/digital-leap-delhi-high-court-allows-filing-of-electronically-signed-legal-documents
+[^32]: Delhi High Court (Original Side) Rules, 2018 — Chapter XI Rule 24 (tender of electronic records) and Annexure C practice directions for e-filing (digital signature); Anhad Law note on the 2021 order allowing electronically signed filings. https://www.anhadlaw.com/post/digital-leap-delhi-high-court-allows-filing-of-electronically-signed-legal-documents ; https://delhihighcourt.nic.in/files/announcements/announcementfile_uknurlit.pdf
 
-[^33]: Kerala High Court, decision on eSigning affidavits (~2024). Leegality analysis. https://www.leegality.com/blog/kerala-hc-digital-thrust
+[^33]: Kerala High Court — amendments to the Civil Rules of Practice (Rule 19 vakalath, Rule 77 affidavit) permitting electronic signatures; Gazette notification. https://highcourt.kerala.gov.in/writereaddata/act_document_1668745553.pdf ; Leegality analysis: https://www.leegality.com/blog/kerala-hc-digital-thrust
 
-[^34]: *M/s South Eastern Coalfields v. State Trading Corporation*, Delhi High Court.
+[^34]: Kerala High Court — e-signed plaint and vakalath cannot be refused suit numbering merely because the court lacks the means to verify the signature (2025). https://www.livelaw.in/high-court/kerala-high-court/suit-number-electronic-signature-resources-verify-kerala-high-court-549131
 
-[^35]: *Archana Kandarp Amin v. Deepak M. Shah & Ors.*, NCLT Ahmedabad Bench. https://ibclaw.in/archana-kandarp-amin-vs-deepak-madhusudanbhai-shah-and-ors-nclt-ahmedabad-bench/
+[^35]: *Archana Kandarp Amin v. Deepak Madhusudanbhai Shah & Ors.*, NCLT Ahmedabad Bench (2025) — power to verify signatures under Section 424 Companies Act, 2013 and Sections 65, 72 BSA 2023. https://ibclaw.in/archana-kandarp-amin-vs-deepak-madhusudanbhai-shah-and-ors-nclt-ahmedabad-bench/
 
 [^36]: Based on cross-referencing of eMudhra quarterly disclosures and UIDAI dashboard data.
 
@@ -76,7 +76,7 @@
 
 [^38]: RBI Digital Lending Guidelines (2022). https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12433
 
-[^39]: IRDAI circular on mandatory e-policies (April 2024).
+[^39]: IRDAI — electronic issuance of insurance policies mandated from 1 April 2024 (e-policies). https://reinasia.com/irdai-mandates-electronic-insurance-policies-from-1-april-2024
 
 [^40]: Leegality Webinar (2025). *eSign for Rural Lending*. https://www.leegality.com/webinar/esign-for-rural-lending
 
@@ -84,7 +84,7 @@
 
 [^42]: Corbado (2026). *10 Biggest Data Breaches in India*. https://www.corbado.com/blog/data-breaches-India
 
-[^43]: UIDAI Face Authentication launch announcement (October 2022) — references biometric failure demographics.
+[^43]: UIDAI Face Authentication launch announcement (October 2022) and subsequent face-authentication circulars; biometric failure-rate figures are drawn from published UIDAI and third-party studies.
 
 [^44]: Multiple industry reports on AI/deepfake threats to biometric authentication (2024–2026).
 
@@ -97,6 +97,12 @@
 [^48]: MeitY, *Report of the Committee on Digital India Act* (May 2023). Shardul Amarchand Mangaldas analysis cited herein.
 
 [^49]: RBIH, Unified Lending Interface — concept note and pilot updates (2023–2026).
+
+[^50]: eMudhra Ltd, *Acquisition of Cryptas International GmbH, Austria* (27 June 2025; 51% stake, including eIDAS QTSP PrimeSign). https://www.nseindia.com/ https://www.einpresswire.com/article_pdf/826162228/emudhra-strengthens-presence-in-europe-through-strategic-investment-in-cryptas-group-which-includes-qtsp-primesign
+
+[^51]: Data Protection Board of India — establishment notification G.S.R. 844(E) (13 November 2025); status tracker, "Data Protection Board status, December 2026" (established in law; no Chairperson or Member appointed as of 3 December 2026). https://www.auditdpdp.com/blog/data-protection-board-status-december-2026
+
+[^52]: Press Information Bureau, "CERT-In cyber security incidents, 2021–2025" (year-wise figures reported to Parliament). https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244504
 
 ---
 
