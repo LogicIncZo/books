@@ -208,7 +208,7 @@ def collect_reference_urls():
 
 GEO_HOSTS = (
     # Returns 404 from outside India; verified 200 from Mumbai (ocitwo), 2026-12-17.
-    "janparichay.meripehchaan.gov.in",
+    "meripehchaan.gov.in",
 )
 
 
