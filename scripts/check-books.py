@@ -259,15 +259,20 @@ def check_live(base):
     print(f"Checking live site {base} ...")
 
     def fetch_json():
-        for attempt in range(15):
+        last = None
+        for attempt in range(24):  # wait for gh-pages deploy + CDN purge (up to ~6 min)
             try:
                 req = urllib.request.Request(f"{base}/books.json?cb={int(time.time())}", headers={"User-Agent": UA, "Accept": "application/json"})
                 with urllib.request.urlopen(req, timeout=URL_TIMEOUT) as resp:
-                    return json.loads(resp.read().decode())
+                    data = json.loads(resp.read().decode())
+                books = data if isinstance(data, list) else []
+                if books and all(str(b.get("page_url", "")).startswith(base) for b in books):
+                    return books
+                last = RuntimeError("books.json still serves pre-deploy URLs")
             except Exception as exc:
                 last = exc
-                time.sleep(15)
-        raise RuntimeError(f"could not fetch {base}/books.json: {last}")
+            time.sleep(15)
+        raise RuntimeError(f"could not fetch updated {base}/books.json: {last}")
 
     try:
         books = fetch_json()
@@ -281,7 +286,12 @@ def check_live(base):
             urls.append(fmt.get("url", ""))
     urls = [u for u in urls if u]
     for u in sorted(set(urls)):
-        state, detail = probe(u)
+        state, detail = "", ""
+        for wait_attempt in range(8):
+            state, detail = probe(u)
+            if state == "ok":
+                break
+            time.sleep(10)
         if state != "ok":
             error(f"live URL not 200: {u} — {detail}")
         else:
