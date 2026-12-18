@@ -175,9 +175,11 @@ html += f"""
 
 <footer>
   <p>By CashlessConsumer · <a href="{booklib.REPO_URL}">Source Repository</a> · <a href="{BASE}/sitemap.xml">Sitemap</a></p>
+  <p style="font-size:0.78rem;">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </footer>
 
 </div>
+<script data-goatcounter="https://ocitwo.hen-economy.ts.net/library/count" async src="https://ocitwo.hen-economy.ts.net/library/count.js"></script>
 </body>
 </html>
 """
