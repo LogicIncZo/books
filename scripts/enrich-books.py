@@ -145,7 +145,7 @@ def main():
 <section style="margin-top:2rem;padding:1rem 1.25rem;border-top:1px solid var(--border,#e0d5c8);font-size:0.85rem;color:var(--muted,#666);">
   <p style="margin:0;">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </section>
-<script data-goatcounter="https://ocitwo.hen-economy.ts.net/library/count" async src="https://ocitwo.hen-economy.ts.net/library/count.js"></script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/library/count" async src="https://stats.cashlessconsumer.in/library/count.js"></script>
 """
             doc = doc.replace("</body>", analytics + "</body>", 1)
 
